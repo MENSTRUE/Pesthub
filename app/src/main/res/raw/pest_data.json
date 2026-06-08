@@ -1,0 +1,1857 @@
+[
+  {
+    "label": "busuk_buah_antraknosa",
+    "namaIndonesia": "Busuk Buah Antraknosa",
+    "namaIlmiah": "Colletotrichum gloeosporioides",
+    "jenis": "Penyakit",
+    "deskripsi": "Penyakit jamur yang menyerang buah cabai dan tomat, menyebabkan bercak coklat kehitaman yang meluas hingga busuk total. Dapat mengurangi hasil panen hingga 50-80% pada kondisi lingkungan lembab.",
+    "tingkatBahaya": "Tinggi",
+    "waktuKritis": "Musim hujan (Oktober–April)",
+    "sumberReferensi": "Balitbangtan, CABI Plant Health",
+    "iconEmoji": "🍅",
+    "gejala": {
+      "awal": "Bercak kecil berwarna coklat muda pada permukaan buah muda, permukaan halus dan sedikit cekung.",
+      "lanjut": "Bercak meluas mencapai diameter 1-2 cm, warna berubah menjadi coklat kehitaman, muncul spora berwarna jingga kemerahan.",
+      "parah": "Buah membusuk total, permukaan tertutup massa spora, buah mengering dan mumifikasi atau rontok sebelum panen."
+    },
+    "penanganan": {
+      "preventif": [
+        "Pilih varietas tahan antraknosa seperti Lado F1 atau Katokkon",
+        "Jaga jarak tanam 50x50 cm untuk sirkulasi udara optimal",
+        "Hindari irigasi sprinkler, gunakan irigasi tetes",
+        "Rotasi tanaman dengan non-solanaceae setiap 2 musim",
+        "Sanitasi kebun dari sisa tanaman terinfeksi"
+      ],
+      "organik": [
+        "Semprotkan ekstrak bawang putih 10% setiap 7 hari",
+        "Aplikasi Trichoderma harzianum pada media tanam",
+        "Larutan tembaga sulfat 0.2% pada awal musim hujan",
+        "Minyak neem 2 ml/L air semprotkan pada buah muda"
+      ],
+      "kimia": [
+        "Azoxystrobin 250 SC (0.5 ml/L) interval 7-14 hari",
+        "Difenoconazole 250 EC (0.5 ml/L) rotasi dengan azoxystrobin",
+        "Mancozeb 80 WP (2 g/L) sebagai perlindungan preventif",
+        "Propineb 70 WP (1.5 g/L) pada tanaman berbuah"
+      ],
+      "darurat": "TINDAKAN DARURAT: Panen semua buah yang sudah terinfeksi dan masukkan ke kantong plastik tertutup, jangan dikompos. Aplikasi fungisida sistemik azoxystrobin dosis ganda dalam 48 jam. Pasang mulsa plastik untuk mencegah percikan tanah ke buah."
+    }
+  },
+  {
+    "label": "kutu_daun_persik",
+    "namaIndonesia": "Kutu Daun Persik",
+    "namaIlmiah": "Myzus persicae",
+    "jenis": "Hama",
+    "deskripsi": "Serangga penghisap cairan tanaman berukuran 1-3 mm, berwarna hijau kekuningan. Selain kerusakan langsung, merupakan vektor utama 100+ jenis virus tanaman.",
+    "tingkatBahaya": "Tinggi",
+    "waktuKritis": "Musim kemarau, suhu 20-28°C",
+    "sumberReferensi": "IPM Asia, Balithorti",
+    "iconEmoji": "🐛",
+    "gejala": {
+      "awal": "Daun muda menggulung ke bawah, terdapat koloni kutu berwarna hijau kekuningan di balik daun dan pucuk tanaman.",
+      "lanjut": "Daun menguning, pertumbuhan terhambat, embun madu menempel di permukaan daun menarik semut.",
+      "parah": "Tanaman kerdil, transmisi virus menyebabkan mosaik daun, tanaman mati sebelum berbuah."
+    },
+    "penanganan": {
+      "preventif": [
+        "Pasang perangkap kuning lengket di sekeliling kebun",
+        "Tanam tanaman pengusir: kemangi, lavender di tepi bedeng",
+        "Mulsa reflektif aluminium untuk menghalau kutu terbang",
+        "Monitor mingguan bagian bawah daun muda"
+      ],
+      "organik": [
+        "Sabun insektisida: 5 ml sabun cuci + 1 L air semprot balik daun",
+        "Ekstrak daun tembakau 5% semprotkan pagi hari",
+        "Minyak neem 2-3 ml/L setiap 5-7 hari",
+        "Semprotan air bertekanan tinggi untuk merontokkan koloni"
+      ],
+      "kimia": [
+        "Imidakloprid 200 SL (0.5 ml/L) aplikasi drench atau semprot",
+        "Thiamethoxam 25 WG (0.2 g/L) sistemik efektif",
+        "Pirimikarb 50 WG (0.75 g/L) selektif tidak membunuh predator",
+        "Flonikamid 50 WG (0.4 g/L) untuk resisten imidakloprid"
+      ],
+      "darurat": "TINDAKAN DARURAT: Isolasi tanaman yang terinfeksi berat. Potong dan bakar bagian tanaman dengan koloni padat. Aplikasi imidakloprid sistemik via drenching dalam 24 jam."
+    }
+  },
+  {
+    "label": "tanaman_sehat",
+    "namaIndonesia": "Tanaman Sehat",
+    "namaIlmiah": null,
+    "jenis": "Sehat",
+    "deskripsi": "Kondisi tanaman dalam keadaan optimal tanpa indikasi serangan hama atau penyakit. Pertumbuhan vegetatif normal dengan warna daun hijau segar.",
+    "tingkatBahaya": "Aman",
+    "waktuKritis": null,
+    "sumberReferensi": null,
+    "iconEmoji": "🌿",
+    "gejala": {
+      "awal": "Daun berwarna hijau merata, permukaan mengkilap, tidak ada bercak atau perubahan warna.",
+      "lanjut": "Pertumbuhan tunas normal, batang kokoh, akar sistem sehat.",
+      "parah": "Tidak ada kondisi parah pada tanaman sehat. Lanjutkan monitoring rutin mingguan."
+    },
+    "penanganan": {
+      "preventif": [
+        "Pertahankan jadwal pemupukan berimbang NPK sesuai fase pertumbuhan",
+        "Lakukan monitoring mingguan untuk deteksi dini hama/penyakit",
+        "Jaga kebersihan kebun dari gulma dan sisa tanaman",
+        "Pastikan drainase baik untuk mencegah genangan air"
+      ],
+      "organik": [
+        "Aplikasi pupuk organik kompos setiap 2 minggu",
+        "Semprot POC untuk menjaga vigor tanaman",
+        "Aplikasi mikoriza dan Trichoderma sebagai biostimulant"
+      ],
+      "kimia": [
+        "Aplikasi pupuk daun mikro bila diperlukan",
+        "Fungisida preventif tembaga setiap 14 hari di musim hujan"
+      ],
+      "darurat": "Tidak diperlukan tindakan darurat. Tanaman dalam kondisi optimal. Jadwalkan monitoring rutin berikutnya dalam 7 hari."
+    }
+  },
+  {
+    "label": "bercak_daun_cercospora",
+    "namaIndonesia": "Bercak Daun Cercospora",
+    "namaIlmiah": "Cercospora capsici",
+    "jenis": "Penyakit",
+    "deskripsi": "Penyakit jamur yang menyerang daun cabai dan tanaman solanaceae lainnya, ditandai bercak melingkar dengan pusat abu-abu dan tepi coklat kemerahan.",
+    "tingkatBahaya": "Sedang",
+    "waktuKritis": "Kelembaban >80%, suhu 25-30°C",
+    "sumberReferensi": "Direktorat Perlindungan Hortikultura",
+    "iconEmoji": "🍃",
+    "gejala": {
+      "awal": "Bercak melingkar kecil 2-3 mm berwarna coklat dengan halo kekuningan di permukaan atas daun.",
+      "lanjut": "Bercak meluas hingga 1 cm, pusat berubah abu-abu dengan spora jamur terlihat sebagai titik hitam halus.",
+      "parah": "Bercak bergabung menyebabkan hawar luas, daun mengering dan rontok prematur."
+    },
+    "penanganan": {
+      "preventif": [
+        "Rotasi tanaman non-solanaceae minimal 1 musim",
+        "Hindari kelembaban tinggi dengan jarak tanam yang cukup",
+        "Sanitasi daun terinfeksi segera setelah terdeteksi",
+        "Gunakan benih bersertifikat bebas patogen"
+      ],
+      "organik": [
+        "Semprotan larutan baking soda 1% + minyak nabati 0.5%",
+        "Ekstrak kompos tea 10%",
+        "Sulfur mikronisasi 80 WP (3 g/L) pada kondisi non-hujan"
+      ],
+      "kimia": [
+        "Klorotalonil 75 WP (2 g/L) preventif setiap 7-10 hari",
+        "Iprodion 50 WP (1.5 g/L) kuratif",
+        "Mankozeb 80 WP (2 g/L) kombinasi dengan iprodion"
+      ],
+      "darurat": "TINDAKAN DARURAT: Potong daun terinfeksi >50% dan musnahkan. Aplikasi fungisida sistemik iprodion dalam 48 jam. Kurangi frekuensi irigasi overhead segera."
+    }
+  },
+  {
+    "label": "lalat_buah",
+    "namaIndonesia": "Lalat Buah",
+    "namaIlmiah": "Bactrocera dorsalis",
+    "jenis": "Hama",
+    "deskripsi": "Hama utama buah-buahan tropis berukuran 8 mm. Betina bertelur di dalam buah menyebabkan kerusakan fatal dari dalam.",
+    "tingkatBahaya": "Tinggi",
+    "waktuKritis": "Saat buah memasuki fase pematangan",
+    "sumberReferensi": "CABI, FAO IPM Guidelines",
+    "iconEmoji": "🪰",
+    "gejala": {
+      "awal": "Titik bekas tusukan ovipositor betina pada kulit buah, buah tampak normal dari luar.",
+      "lanjut": "Buah mulai membusuk dari dalam, daging berair dan berbau, larva putih kecil terlihat.",
+      "parah": "Buah rontok prematur, seluruh daging buah hancur dipenuhi belatung."
+    },
+    "penanganan": {
+      "preventif": [
+        "Pasang perangkap protein bait setiap 25 meter",
+        "Bungkus buah individual dengan plastik saat diameter 2 cm",
+        "Kumpulkan dan musnahkan buah rontok setiap hari",
+        "Pasang perangkap Metil Eugenol + insektisida malathion"
+      ],
+      "organik": [
+        "Protein bait organik: 1 L air + 100 g gula merah + 50 ml cuka",
+        "Perangkap botol dengan campuran cuka apel dan air sabun",
+        "GF120 Naturalyte spinosad-based protein bait"
+      ],
+      "kimia": [
+        "Malathion 57 EC dalam station bait",
+        "Spinosad 120 SC protein bait aplikasi 100 ml/pohon",
+        "Dimethoate 400 EC bait station setiap 7-10 hari"
+      ],
+      "darurat": "TINDAKAN DARURAT: Panen semua buah masak segera. Pasang bait station Metil Eugenol setiap 10 meter. Kumpulkan dan rebus semua buah jatuh sebelum dibuang."
+    }
+  },
+  {
+    "label": "tungau_merah",
+    "namaIndonesia": "Tungau Merah",
+    "namaIlmiah": "Tetranychus urticae",
+    "jenis": "Hama",
+    "deskripsi": "Artropoda berukuran 0.5 mm berwarna merah-jingga, menghisap cairan sel daun. Berkembang biak sangat cepat dan mudah resisten terhadap akarisida.",
+    "tingkatBahaya": "Sedang",
+    "waktuKritis": "Musim kemarau panjang, suhu >30°C",
+    "sumberReferensi": "UC IPM, Balitro",
+    "iconEmoji": "🕷️",
+    "gejala": {
+      "awal": "Bintik putih keperakan kecil (stippling) pada permukaan atas daun, jaring halus di balik daun.",
+      "lanjut": "Daun menguning dari tepi, permukaan berbintik padat, jaring meluas menutupi pucuk tanaman.",
+      "parah": "Daun mengering dan rontok massal, tanaman kehilangan kapasitas fotosintesis."
+    },
+    "penanganan": {
+      "preventif": [
+        "Jaga kelembaban kebun dengan irigasi teratur di musim kemarau",
+        "Pertahankan populasi predator alami Phytoseiulus persimilis",
+        "Semprotkan air bertekanan ke balik daun mingguan"
+      ],
+      "organik": [
+        "Minyak neem 3 ml/L + sabun insektisida 2 ml/L",
+        "Larutan belerang 80 WP (3 g/L) pada suhu <35°C",
+        "Pelepasan predator Phytoseiulus persimilis 3-5 per tanaman"
+      ],
+      "kimia": [
+        "Abamektin 1.8 EC (0.5 ml/L)",
+        "Hexythiazox 5 EC (1 ml/L) khusus telur dan nimfa",
+        "Spiromesifen 240 SC (0.8 ml/L) rotasi dengan abamektin"
+      ],
+      "darurat": "TINDAKAN DARURAT: Potong bagian tanaman dengan infestasi padat. Aplikasi abamektin dalam 24 jam. Isolasi tanaman terinfeksi berat."
+    }
+  },
+  {
+    "label": "hawar_daun_phytophthora",
+    "namaIndonesia": "Hawar Daun Phytophthora",
+    "namaIlmiah": "Phytophthora infestans",
+    "jenis": "Penyakit",
+    "deskripsi": "Oomycete destruktif penyebab hawar daun pada tomat dan kentang. Dapat menghancurkan panen dalam 7-10 hari pada kondisi lembab.",
+    "tingkatBahaya": "Tinggi",
+    "waktuKritis": "Suhu 15-25°C dengan kelembaban >90%",
+    "sumberReferensi": "CABI, Cornell Plant Pathology",
+    "iconEmoji": "🥀",
+    "gejala": {
+      "awal": "Bercak basah berwarna hijau tua keabu-abuan di tepi dan ujung daun, tampak berminyak.",
+      "lanjut": "Bercak cepat meluas dan berubah coklat kehitaman, sisi bawah daun terlihat pertumbuhan jamur putih abu-abu.",
+      "parah": "Seluruh tanaman hawar dalam 3-7 hari, batang dan buah juga terinfeksi."
+    },
+    "penanganan": {
+      "preventif": [
+        "Pilih varietas tahan late blight",
+        "Hindari penanaman di area rendah dengan drainase buruk",
+        "Monitoring intensif saat musim hujan",
+        "Jarak tanam minimal 60x75 cm"
+      ],
+      "organik": [
+        "Tembaga hidroksida 77 WP (3 g/L) preventif mingguan",
+        "Copper octanoate 10 SC (3 ml/L) pada awal simptom",
+        "Kalium bikarbonat 5 g/L sebagai pelengkap"
+      ],
+      "kimia": [
+        "Metalaksil-M 4% + Mankozeb 64% WP (2.5 g/L) sistemik",
+        "Dimethomorph 50 WP (1 g/L) kurasi 48 jam setelah infeksi",
+        "Cyazofamid 160 SC (0.5 ml/L) untuk strain resisten"
+      ],
+      "darurat": "TINDAKAN DARURAT: Hentikan irigasi overhead segera. Potong dan bakar semua bagian tanaman terinfeksi. Aplikasi metalaksil-M sistemik SEGERA dalam 12 jam."
+    }
+  },
+  {
+    "label": "ulat_grayak",
+    "namaIndonesia": "Ulat Grayak",
+    "namaIlmiah": "Spodoptera frugiperda",
+    "jenis": "Hama",
+    "deskripsi": "Hama invasif yang menyerang lebih dari 350 spesies tanaman. Sangat rakus dan bergerak berkelompok memakan daun dan batang dalam waktu singkat.",
+    "tingkatBahaya": "Tinggi",
+    "waktuKritis": "Fase vegetatif tanaman, malam hari",
+    "sumberReferensi": "FAO, CABI, CIMMYT",
+    "iconEmoji": "🐛",
+    "gejala": {
+      "awal": "Lubang-lubang kecil tidak teratur pada daun muda, kotoran hijau tua di titik tumbuh.",
+      "lanjut": "Daun dimakan dari tepi, lubang besar tidak beraturan, ulat 3-4 cm coklat kehitaman.",
+      "parah": "Tanaman gundul total dalam 2-3 malam, titik tumbuh dimakan menyebabkan kematian."
+    },
+    "penanganan": {
+      "preventif": [
+        "Monitor pheromone trap FAW setiap 2 hari",
+        "Tanam jagung perangkap di tepi lahan",
+        "Pertahankan parasitoid alami Telenomus remus"
+      ],
+      "organik": [
+        "Bacillus thuringiensis var. kurstaki 16 g/L aplikasi malam hari",
+        "Spinosad 120 SC (0.5 ml/L)",
+        "Ekstrak daun mimba 5%"
+      ],
+      "kimia": [
+        "Klorantraniliprol 200 SC (0.4 ml/L) sangat efektif",
+        "Spinetoram 120 SC (0.5 ml/L) rotasi",
+        "Emamektin benzoat 5 SG (0.4 g/L)"
+      ],
+      "darurat": "TINDAKAN DARURAT: Penangkapan manual ulat besar di malam hari. Aplikasi klorantraniliprol konsentrasi penuh pukul 18.00. Koordinasi pengendalian massal dengan petani sekitar."
+    }
+  },
+  {
+    "label": "layu_fusarium",
+    "namaIndonesia": "Layu Fusarium",
+    "namaIlmiah": "Fusarium oxysporum",
+    "jenis": "Penyakit",
+    "deskripsi": "Penyakit layu vaskular yang menyerang sistem pembuluh tanaman. Patogen tular tanah yang dapat bertahan lebih dari 10 tahun. Tidak dapat disembuhkan setelah tanaman terinfeksi.",
+    "tingkatBahaya": "Tinggi",
+    "waktuKritis": "Fase pertumbuhan aktif, tanah asam pH<6",
+    "sumberReferensi": "USDA ARS, Balitsa",
+    "iconEmoji": "🥀",
+    "gejala": {
+      "awal": "Satu atau beberapa daun layu di siang hari namun kembali segar di malam hari.",
+      "lanjut": "Kelayuan permanen, irisan batang menunjukkan warna coklat pada jaringan vaskular.",
+      "parah": "Tanaman mati mendadak, seluruh sistem vaskular tersumbat."
+    },
+    "penanganan": {
+      "preventif": [
+        "Gunakan benih bersertifikat bebas Fusarium",
+        "Solarisasi tanah 3-4 minggu sebelum tanam",
+        "Pertahankan pH tanah 6.5-7.0 dengan pengapuran",
+        "Rotasi tanaman non-host minimal 3-4 tahun"
+      ],
+      "organik": [
+        "Biofumigasi dengan brassica: benam tanaman sawi segar ke tanah",
+        "Aplikasi Bacillus subtilis PGPR pada perakaran",
+        "Trichoderma harzianum 10 g/L siram perakaran saat transplant"
+      ],
+      "kimia": [
+        "Thiophanate methyl 70 WP (1.5 g/L) drenching akar",
+        "Propiconazole 250 EC (1 ml/L) sistemik",
+        "Carbendazim 50 WP (1 g/L) preventif saat tanam"
+      ],
+      "darurat": "TINDAKAN DARURAT: Cabut dan bakar tanaman yang sudah layu permanen. Isolasi area dengan kapur tohor 100 g/m². Aplikasi thiophanate methyl drench intensif pada tanaman sehat di sekitar."
+    }
+  },
+  {
+    "label": "embun_tepung",
+    "namaIndonesia": "Embun Tepung",
+    "namaIlmiah": "Erysiphe cichoracearum",
+    "jenis": "Penyakit",
+    "deskripsi": "Penyakit jamur obligat yang menginfeksi permukaan daun membentuk lapisan serbuk putih. Berkembang pada kondisi kering dengan angin.",
+    "tingkatBahaya": "Sedang",
+    "waktuKritis": "Kelembaban 70-90%, suhu 20-28°C",
+    "sumberReferensi": "Plant Disease Management, APS",
+    "iconEmoji": "🍃",
+    "gejala": {
+      "awal": "Bercak serbuk putih kecil di permukaan atas daun tua, mudah terhapus dengan jari.",
+      "lanjut": "Bercak meluas membentuk lapisan serbuk putih tebal di kedua permukaan daun.",
+      "parah": "Seluruh permukaan daun tertutup serbuk putih, daun mongering dan rontok."
+    },
+    "penanganan": {
+      "preventif": [
+        "Pilih varietas tahan embun tepung bila tersedia",
+        "Jaga sirkulasi udara dengan jarak tanam cukup",
+        "Hindari pemupukan nitrogen berlebihan"
+      ],
+      "organik": [
+        "Larutan susu 10-30% semprot permukaan daun",
+        "Baking soda 5 g + minyak nabati 5 ml + 1 L air",
+        "Sulfur mikronisasi 80 WP (3 g/L)"
+      ],
+      "kimia": [
+        "Trifloxystrobin 50 WG (0.3 g/L) strobilurin",
+        "Tebuconazole 250 EC (0.5 ml/L) triazol kuratif",
+        "Myclobutanil 40 WP (0.5 g/L) sistemik"
+      ],
+      "darurat": "TINDAKAN DARURAT: Potong daun dengan infestasi >70%. Aplikasi trifloxystrobin segera. Pastikan tanaman tidak kekurangan air."
+    }
+  },
+  {
+    "label": "thrips",
+    "namaIndonesia": "Thrips",
+    "namaIlmiah": "Thrips parvispinus",
+    "jenis": "Hama",
+    "deskripsi": "Serangga berukuran 1-2 mm yang menghisap cairan sel dan merusak jaringan epidermal. Vektor penting virus TSWV dan INSV.",
+    "tingkatBahaya": "Sedang",
+    "waktuKritis": "Musim kemarau, suhu tinggi >28°C",
+    "sumberReferensi": "Thrips ID, IPM Asia",
+    "iconEmoji": "🦟",
+    "gejala": {
+      "awal": "Goresan perak pada permukaan daun, pucuk tanaman keriting dan cacat.",
+      "lanjut": "Kelopak bunga rusak berbintik hitam, buah berbercak koreng perak.",
+      "parah": "Buah sangat cacat tidak dapat dijual, gejala virus TSWV pada buah."
+    },
+    "penanganan": {
+      "preventif": [
+        "Pasang perangkap biru lengket",
+        "Mulsa reflektif aluminium",
+        "Semprot air ke bunga setiap pagi"
+      ],
+      "organik": [
+        "Minyak neem 3 ml/L + sabun insektisida semprot ke bunga",
+        "Spinosad 120 SC (0.5 ml/L)",
+        "Pelepasan predator Amblyseius cucumeris"
+      ],
+      "kimia": [
+        "Thiamethoxam 25 WG (0.4 g/L) sistemik ke bunga",
+        "Fipronil 5 SC (1 ml/L)",
+        "Abamektin 1.8 EC (1 ml/L) kontak efektif"
+      ],
+      "darurat": "TINDAKAN DARURAT: Semprot bunga dan pucuk dengan spinosad dalam 24 jam. Pasang perangkap biru massal. Jika virus TSWV muncul, cabut dan musnahkan tanaman terinfeksi."
+    }
+  },
+  {
+    "label": "kutu_putih_tepung",
+    "namaIndonesia": "Kutu Putih Tepung",
+    "namaIlmiah": "Phenacoccus manihoti",
+    "jenis": "Hama",
+    "deskripsi": "Serangga penghisap bertubuh lunak berlapis lilin putih. Membentuk koloni besar di ketiak daun menghasilkan embun madu yang mendorong tumbuhnya jelaga.",
+    "tingkatBahaya": "Sedang",
+    "waktuKritis": "Musim kemarau, tanaman stres kekeringan",
+    "sumberReferensi": "IITA Mealybug IPM",
+    "iconEmoji": "🦗",
+    "gejala": {
+      "awal": "Massa putih tepung di ketiak daun, semut berkeliaran di sekitar koloni.",
+      "lanjut": "Koloni menyebar ke seluruh pucuk, daun menguning dan keriting.",
+      "parah": "Tanaman kerdil, seluruh kanopi tertutup kutu dan jelaga hitam."
+    },
+    "penanganan": {
+      "preventif": [
+        "Karantina bibit masuk dari sumber terpercaya",
+        "Kendalikan populasi semut yang melindungi kutu",
+        "Semprotkan air bertekanan tinggi mingguan"
+      ],
+      "organik": [
+        "Sabun insektisida kalium 2% semprotkan langsung ke koloni",
+        "Alkohol isopropil 70% untuk koloni kecil",
+        "Minyak neem 5 ml/L + sabun cuci 2 ml/L"
+      ],
+      "kimia": [
+        "Buprofezin 25 WP (1 g/L) insect growth regulator",
+        "Spirotetramat 150 OD (1 ml/L) sistemik",
+        "Chlorpyrifos 200 EC (1.5 ml/L) kontak cepat"
+      ],
+      "darurat": "TINDAKAN DARURAT: Potong bagian tanaman dengan koloni terpadat dan bakar. Semprot seluruh kanopi dengan spirotetramat. Kendalikan semut penjaga dengan umpan bait insektisida."
+    }
+  },
+  {
+    "label": "karat_daun",
+    "namaIndonesia": "Karat Daun",
+    "namaIlmiah": "Phakopsora pachyrhizi",
+    "jenis": "Penyakit",
+    "deskripsi": "Penyakit jamur karat yang sangat agresif pada kedelai. Epidemi dapat menghancurkan panen dalam 3-4 minggu.",
+    "tingkatBahaya": "Tinggi",
+    "waktuKritis": "Musim hujan, kelembaban >80% selama >6 jam",
+    "sumberReferensi": "Soybean Rust Research Network, USDA",
+    "iconEmoji": "🌿",
+    "gejala": {
+      "awal": "Bintik kecil berwarna abu-abu kecoklatan di permukaan bawah daun.",
+      "lanjut": "Pustul berkembang melepaskan spora coklat kemerahan, daun menguning dari bawah.",
+      "parah": "Defoliasi masif, polong tidak terisi sempurna, kehilangan hasil 10-80%."
+    },
+    "penanganan": {
+      "preventif": [
+        "Tanam varietas tahan parsial yang direkomendasikan",
+        "Tanam lebih awal untuk menghindari puncak epidemi",
+        "Jarak tanam lebar untuk mengurangi kelembaban kanopi"
+      ],
+      "organik": [
+        "Sulfur 80 WP (3 g/L) preventif setiap 7 hari",
+        "Tembaga oksiklorida 50 WP (3 g/L) preventif",
+        "Kalium bikarbonat + minyak hortikultura 1%"
+      ],
+      "kimia": [
+        "Trifloxystrobin + Tebuconazole (0.4 g/L)",
+        "Azoxystrobin + Cyproconazole (0.75 ml/L)",
+        "Propiconazole 250 EC (0.5 ml/L) kuratif dalam 48 jam"
+      ],
+      "darurat": "TINDAKAN DARURAT: Aplikasi fungisida strobilurin + triazol kombinasi dalam 24 jam. Semprot hingga runoff di seluruh kanopi. Lapor PPL jika serangan meluas."
+    }
+  },
+  {
+    "label": "virus_kuning",
+    "namaIndonesia": "Virus Kuning Cabai",
+    "namaIlmiah": "Pepper Yellow Leaf Curl Virus",
+    "jenis": "Penyakit",
+    "deskripsi": "Penyakit virus yang ditularkan oleh kutu kebul. Tidak ada obat untuk tanaman terinfeksi. Pencegahan vektor adalah satu-satunya strategi efektif.",
+    "tingkatBahaya": "Tinggi",
+    "waktuKritis": "Sepanjang musim, populasi kutu kebul tinggi",
+    "sumberReferensi": "Virology Journal, AVRDC",
+    "iconEmoji": "🌶️",
+    "gejala": {
+      "awal": "Daun muda menguning dengan cepat, tulang daun tetap hijau menciptakan pola urat hijau.",
+      "lanjut": "Daun menggulung ke atas, ukuran daun mengecil, bunga rontok.",
+      "parah": "Tanaman steril, buah tidak terbentuk atau sangat kecil cacat."
+    },
+    "penanganan": {
+      "preventif": [
+        "Kendalikan ketat vektor kutu kebul",
+        "Pasang insect net 50 mesh di awal pertanaman",
+        "Mulsa plastik perak untuk menghalau kutu kebul",
+        "Bersihkan inang alternatif di sekitar lahan"
+      ],
+      "organik": [
+        "Minyak neem untuk menekan populasi kutu kebul vektor",
+        "Perangkap kuning massal",
+        "Sabun insektisida untuk mengurangi populasi nimfa"
+      ],
+      "kimia": [
+        "Imidakloprid 200 SL via drench (0.5 ml/L)",
+        "Thiamethoxam 25 WG (0.4 g/L) sistemik",
+        "Spiromesifen 240 SC (0.8 ml/L)"
+      ],
+      "darurat": "TINDAKAN DARURAT: Cabut dan musnahkan SEGERA semua tanaman bergejala. Kendalikan kutu kebul di tanaman sehat secara agresif. Pasang insect net darurat."
+    }
+  },
+  {
+    "label": "wereng_coklat",
+    "namaIndonesia": "Wereng Coklat",
+    "namaIlmiah": "Nilaparvata lugens",
+    "jenis": "Hama",
+    "deskripsi": "Hama padi paling destruktif di Asia Tenggara. Menghisap floem menyebabkan hopperburn. Juga vektor Grassy Stunt dan Ragged Stunt virus.",
+    "tingkatBahaya": "Tinggi",
+    "waktuKritis": "Fase bunting dan pengisian bulir padi",
+    "sumberReferensi": "IRRI, Balitpa, FAO Rice IPM",
+    "iconEmoji": "🌾",
+    "gejala": {
+      "awal": "Rumpun padi menguning dari daun bawah, koloni wereng coklat di pangkal batang.",
+      "lanjut": "Area kuning meluas membentuk pola hopperburn oval, rumpun mengering dari pinggir.",
+      "parah": "Seluruh petakan layu dan mengering seperti terbakar dalam 3-5 hari."
+    },
+    "penanganan": {
+      "preventif": [
+        "Tanam varietas tahan: Ciherang, Inpari 13, Inpari 33",
+        "Hindari pemupukan urea berlebihan",
+        "Pertahankan musuh alami: laba-laba, kepik Cyrtorhinus",
+        "Tanam serempak dengan petani sekitar"
+      ],
+      "organik": [
+        "Ekstrak daun nimba 5% semprotkan ke pangkal batang",
+        "Beauveria bassiana 10^8 konidia/ml",
+        "Konservasi predator alami"
+      ],
+      "kimia": [
+        "Buprofezin 25 WP (1 g/L) IGR spesifik wereng",
+        "Pymetrozine 50 WG (0.4 g/L) sistemik anti-feeding",
+        "Dinotefuran 20 SG (0.5 g/L)"
+      ],
+      "darurat": "TINDAKAN DARURAT: Turunkan air lahan segera dan semprot pangkal batang dengan buprofezin. Koordinasikan pengendalian serempak dengan petani sekitar radius 100 m."
+    }
+  },
+  {
+    "label": "blas_daun",
+    "namaIndonesia": "Blas Daun Padi",
+    "namaIlmiah": "Pyricularia oryzae",
+    "jenis": "Penyakit",
+    "deskripsi": "Penyakit jamur padi paling penting di dunia, menyebabkan kehilangan hasil 10-30% setiap tahun secara global.",
+    "tingkatBahaya": "Tinggi",
+    "waktuKritis": "Kelembaban tinggi, suhu 25-28°C, angin kencang",
+    "sumberReferensi": "International Rice Blast Consortium, IRRI",
+    "iconEmoji": "🌾",
+    "gejala": {
+      "awal": "Bercak kecil berbentuk belah ketupat berwarna abu-abu dengan tepi coklat dan halo kuning.",
+      "lanjut": "Bercak meluas membentuk lesi besar, bergabung menyebabkan daun mati.",
+      "parah": "Blas leher menyebabkan leher malai putih dan patah, bulir hampa total."
+    },
+    "penanganan": {
+      "preventif": [
+        "Tanam varietas tahan lokal yang direkomendasikan BPTP setempat",
+        "Hindari pemupukan nitrogen berlebihan (maks 120 kg/ha)",
+        "Monitoring bercak daun sejak 2-3 minggu setelah tanam"
+      ],
+      "organik": [
+        "Silika (SiO2) 200 kg/ha meningkatkan ketahanan sel",
+        "Kompos jerami meningkatkan ketahanan tanaman",
+        "Trichoderma harzianum drench awal tanam"
+      ],
+      "kimia": [
+        "Trisiklazol 75 WP (1.5 g/L)",
+        "Propiconazole 250 EC (0.5 ml/L) triazol sistemik",
+        "Azoxystrobin 250 SC (0.5 ml/L) preventif",
+        "Isoprothiolane 40 EC (1 ml/L)"
+      ],
+      "darurat": "TINDAKAN DARURAT: Aplikasi trisiklazol atau propiconazole SEGERA pada gejala pertama blas leher. Ulangi 10-14 hari kemudian. Hentikan pemupukan nitrogen."
+    }
+  },
+  {
+    "label": "hawar_daun_padi",
+    "namaIndonesia": "Hawar Daun Bakteri Padi",
+    "namaIlmiah": "Xanthomonas oryzae pv. oryzae",
+    "jenis": "Penyakit",
+    "deskripsi": "Penyakit bakteri padi paling penting di Asia. Menyebabkan layu kresek di fase muda dan hawar daun di fase lanjut.",
+    "tingkatBahaya": "Tinggi",
+    "waktuKritis": "Musim hujan, setelah banjir atau angin kencang",
+    "sumberReferensi": "IRRI, Phytopathology",
+    "iconEmoji": "🌾",
+    "gejala": {
+      "awal": "Tepi daun menguning dan mengering dari ujung, jalur kuning mengikuti tulang daun.",
+      "lanjut": "Daun mengering dari tepi ke tengah, permukaan daun mengandung eksudat bakteri.",
+      "parah": "Layu kresek pada bibit, hawar daun luas pada tanaman dewasa."
+    },
+    "penanganan": {
+      "preventif": [
+        "Tanam varietas tahan: Inpari 1-13",
+        "Hindari pemupukan nitrogen tinggi di musim hujan",
+        "Drainase lahan setelah banjir sesegera mungkin"
+      ],
+      "organik": [
+        "Tembaga oksiklorida 50 WP (3 g/L) preventif",
+        "Bacillus subtilis GB03 (5 ml/L)"
+      ],
+      "kimia": [
+        "Bismerthiazol 20 WP (3 g/L) bakterisida spesifik",
+        "Copper hydroxide 77 WP (2.5 g/L) preventif",
+        "Kasugamisin 2 SL (3 ml/L) kuratif dini"
+      ],
+      "darurat": "TINDAKAN DARURAT: Drainase lahan segera bila tergenang. Hindari pemupukan nitrogen. Aplikasi bismerthiazol dalam 24 jam. Lapor ke PPL bila >30% tanaman terinfeksi."
+    }
+  },
+  {
+    "label": "penggerek_batang_padi",
+    "namaIndonesia": "Penggerek Batang Padi",
+    "namaIlmiah": "Scirpophaga incertulas",
+    "jenis": "Hama",
+    "deskripsi": "Hama utama padi yang menggerek batang di fase vegetatif (deadheart) dan generatif (whitehead).",
+    "tingkatBahaya": "Tinggi",
+    "waktuKritis": "Fase anakan maksimum dan awal bunting",
+    "sumberReferensi": "IRRI, Litbang Pertanian",
+    "iconEmoji": "🌾",
+    "gejala": {
+      "awal": "Telur massa berbulu coklat kemerahan di permukaan daun, larva muda memotong daun tengah.",
+      "lanjut": "Daun tengah mati dan mudah dicabut (deadheart) atau malai putih hampa (whitehead).",
+      "parah": "Whitehead massal, kehilangan hasil 20-80%."
+    },
+    "penanganan": {
+      "preventif": [
+        "Cabut dan musnahkan telur yang ditemukan di daun",
+        "Tanam varietas dengan batang keras",
+        "Tanam serempak dengan petani sekitar"
+      ],
+      "organik": [
+        "Trichogramma japonicum parasitoid telur 150.000/ha/minggu",
+        "Bacillus thuringiensis kurstaki 1.5 kg/ha",
+        "Neem seed kernel extract 5%"
+      ],
+      "kimia": [
+        "Klorantraniliprol 200 SC (0.4 ml/L)",
+        "Karbofuran 3 G (30 kg/ha) tabur saat anakan",
+        "Fipronil 5 SC (1 ml/L)"
+      ],
+      "darurat": "TINDAKAN DARURAT: Potong dan hancurkan malai whitehead segera. Semprot batang padi dengan klorantraniliprol dalam 24 jam."
+    }
+  },
+  {
+    "label": "tikus_sawah",
+    "namaIndonesia": "Tikus Sawah",
+    "namaIlmiah": "Rattus argentiventer",
+    "jenis": "Hama",
+    "deskripsi": "Hama tikus spesialis sawah yang menyerang dari persemaian hingga panen. Dapat menghabiskan petakan padi dalam satu malam.",
+    "tingkatBahaya": "Tinggi",
+    "waktuKritis": "Fase anakan dan fase masak susu hingga panen",
+    "sumberReferensi": "IRRI, Litbang Pertanian, FAO",
+    "iconEmoji": "🐀",
+    "gejala": {
+      "awal": "Batang padi terpotong serong 45°, bekas gigitan rapi, kotoran tikus di pematang.",
+      "lanjut": "Serangan melebar dari tepi ke tengah lahan, lubang sarang di pematang.",
+      "parah": "Kerusakan merata di seluruh lahan, batang habis dipotong."
+    },
+    "penanganan": {
+      "preventif": [
+        "Tanam serempak dengan petani sekitar",
+        "Gropyokan massal sebelum tanam",
+        "Pasang bubu perangkap di pematang",
+        "Pelihara barn owl dengan pemasangan ROBO"
+      ],
+      "organik": [
+        "Pemasangan ROBO (Rumah Burung Hantu) 1 per 25 ha",
+        "Perangkap hidup di pematang",
+        "Fumigasi sarang dengan belerang cair"
+      ],
+      "kimia": [
+        "Brodifacoum 0.005% rodentisida antikoagulan",
+        "Bromadiolon 0.005% umpan rodentisida",
+        "Coumatetralyl 0.0375% dalam stasiun tertutup"
+      ],
+      "darurat": "TINDAKAN DARURAT: Gropyokan massal darurat koordinasikan dengan seluruh petani. Pasang perangkap dan stasiun racun massal dalam 24 jam. Lapor ke Dinas Pertanian."
+    }
+  },
+  {
+    "label": "kutu_kebul",
+    "namaIndonesia": "Kutu Kebul",
+    "namaIlmiah": "Bemisia tabaci",
+    "jenis": "Hama",
+    "deskripsi": "Serangga pemangsa kecil putih berlapis lilin. Vektor kritis puluhan jenis geminivirus yang menghancurkan tanaman sayur.",
+    "tingkatBahaya": "Tinggi",
+    "waktuKritis": "Musim kemarau, suhu >28°C",
+    "sumberReferensi": "Bemisia tabaci Complex, Virology Journal",
+    "iconEmoji": "🦟",
+    "gejala": {
+      "awal": "Serangga putih kecil beterbangan saat tanaman disentuh, nimfa hijau transparan di balik daun.",
+      "lanjut": "Daun menguning dan keriting, embun madu dan jelaga pada permukaan daun.",
+      "parah": "Tanaman kerdil, daun menggulung parah karena infeksi virus."
+    },
+    "penanganan": {
+      "preventif": [
+        "Pasang perangkap kuning lengket massal",
+        "Mulsa plastik perak",
+        "Insect net 50 mesh di persemaian"
+      ],
+      "organik": [
+        "Minyak neem 3 ml/L semprotkan balik daun",
+        "Sabun insektisida potasium 2%",
+        "Beauveria bassiana 10^8 konidia/ml"
+      ],
+      "kimia": [
+        "Spiromesifen 240 SC (0.8 ml/L) khusus nimfa dan telur",
+        "Pyriproxyfen 100 EC (0.5 ml/L) IGR ovicidal",
+        "Thiamethoxam 25 WG (0.4 g/L) sistemik via drench"
+      ],
+      "darurat": "TINDAKAN DARURAT: Pasang insect net darurat. Aplikasi spiromesifen SEGERA. Cabut dan musnahkan tanaman dengan gejala virus parah."
+    }
+  },
+  {
+    "label": "layu_bakteri",
+    "namaIndonesia": "Layu Bakteri",
+    "namaIlmiah": "Ralstonia solanacearum",
+    "jenis": "Penyakit",
+    "deskripsi": "Bakteri tular tanah paling destruktif, menyerang lebih dari 200 spesies. Dapat bertahan di tanah lebih dari 30 tahun. Tidak ada pengobatan.",
+    "tingkatBahaya": "Tinggi",
+    "waktuKritis": "Suhu tanah >25°C, tanah lembab dengan luka akar",
+    "sumberReferensi": "Ralstonia Genome Consortium, CABI",
+    "iconEmoji": "🥀",
+    "gejala": {
+      "awal": "Layu tiba-tiba pada 1-2 pucuk di siang hari, segar kembali malam hari.",
+      "lanjut": "Layu permanen, potong batang rendam di air: eksudat bakteri putih seperti susu mengalir.",
+      "parah": "Seluruh tanaman layu dan mati dalam 3-7 hari, akar dan batang membusuk coklat."
+    },
+    "penanganan": {
+      "preventif": [
+        "Solarisasi tanah intensif 6-8 minggu sebelum tanam",
+        "Pertahankan pH tanah >6.5 dengan pengapuran",
+        "Rotasi dengan serealia minimum 3-4 tahun",
+        "Hindari alat masuk lahan terinfeksi tanpa desinfeksi"
+      ],
+      "organik": [
+        "Biofumigasi brassica: benam 50 ton sawi hijau segar/ha",
+        "Bacillus subtilis PGPR aplikasi rutin preventif"
+      ],
+      "kimia": [
+        "Kasugamisin 2 SL (4 ml/L) drench akar",
+        "Copper hydroxide drench perakaran"
+      ],
+      "darurat": "TINDAKAN DARURAT: Cabut dan BAKAR semua tanaman sakit. Isolasi area dengan kapur tohor 200 g/m². Desinfeksi semua alat pertanian. Laporkan ke Dinas Pertanian."
+    }
+  },
+  {
+    "label": "bercak_ungu_bawang",
+    "namaIndonesia": "Bercak Ungu Bawang",
+    "namaIlmiah": "Alternaria porri",
+    "jenis": "Penyakit",
+    "deskripsi": "Penyakit jamur utama bawang merah di Indonesia, terutama di Brebes dan Nganjuk. Menyebabkan kerugian 30-80% saat epidemi musim hujan.",
+    "tingkatBahaya": "Tinggi",
+    "waktuKritis": "Musim hujan, kelembaban >80%, suhu 25-30°C",
+    "sumberReferensi": "Balitsa, Direktorat Hortikultura",
+    "iconEmoji": "🧅",
+    "gejala": {
+      "awal": "Bintik putih kecil berair di permukaan daun bawang, dengan halo ungu kecoklatan.",
+      "lanjut": "Bercak oval membesar berwarna ungu gelap dengan zona konsentrik.",
+      "parah": "Daun mengering dari ujung ke pangkal, seluruh batang daun rubuh."
+    },
+    "penanganan": {
+      "preventif": [
+        "Rotasi dengan non-allium minimal 2 musim",
+        "Aplikasi fungisida preventif sejak 2 minggu setelah tanam",
+        "Gunakan benih/bibit sehat bebas Alternaria"
+      ],
+      "organik": [
+        "Tembaga oksiklorida 50 WP (2.5 g/L) preventif setiap 7 hari",
+        "Minyak neem 3 ml/L + perekat",
+        "Trichoderma harzianum 10^7 konidia/ml"
+      ],
+      "kimia": [
+        "Iprodion 50 WP (1.5 g/L) standar bawang merah",
+        "Mankozeb 80 WP (2 g/L) + Iprodion kuratif bergantian",
+        "Propiconazole 250 EC (0.5 ml/L)"
+      ],
+      "darurat": "TINDAKAN DARURAT: Semprot campuran Mankozeb + Iprodion segera. Kurangi irigasi overhead. Buang daun dengan bercak besar agar tidak menjadi sumber spora."
+    }
+  },
+  {
+    "label": "penyakit_layu_cabai",
+    "namaIndonesia": "Layu Phytophthora Cabai",
+    "namaIlmiah": "Phytophthora capsici",
+    "jenis": "Penyakit",
+    "deskripsi": "Penyakit oomycete yang menyerang seluruh bagian tanaman cabai. Sering disebut cabai mati mendadak karena cepatnya perkembangan.",
+    "tingkatBahaya": "Tinggi",
+    "waktuKritis": "Musim hujan, genangan air >24 jam",
+    "sumberReferensi": "Balai Penelitian Tanaman Sayuran, CABI",
+    "iconEmoji": "🌶️",
+    "gejala": {
+      "awal": "Tanaman tiba-tiba layu tanpa alasan jelas, pangkal batang gelap.",
+      "lanjut": "Pangkal batang membusuk dan menghitam setinggi 5-10 cm dari tanah.",
+      "parah": "Seluruh tanaman layu dan mati dalam 3-5 hari, akar busuk."
+    },
+    "penanganan": {
+      "preventif": [
+        "Tanam di bedengan tinggi 30-40 cm untuk drainase baik",
+        "Hindari penyiraman berlebih",
+        "Mulsa plastik hitam perak",
+        "Rotasi dengan non-solanaceae setiap 2 musim"
+      ],
+      "organik": [
+        "Aplikasi Trichoderma harzianum preventif ke tanah",
+        "Fosetil-Al 80 WP (2.5 g/L) siram perakaran preventif"
+      ],
+      "kimia": [
+        "Metalaksil-M 4% SL (1.5 ml/L) drench perakaran utama",
+        "Dimethomorph 50 WP (1 g/L) sistemik rotasi",
+        "Propamokarb 722 SL (3 ml/L)"
+      ],
+      "darurat": "TINDAKAN DARURAT: Hentikan penyiraman segera. Cabut tanaman yang sudah layu. Drench metalaksil-M pada tanaman sehat di sekitar. Perbaiki drainase dalam 24 jam."
+    }
+  },
+  {
+    "label": "antraknosa_mangga",
+    "namaIndonesia": "Antraknosa Mangga",
+    "namaIlmiah": "Colletotrichum gloeosporioides",
+    "jenis": "Penyakit",
+    "deskripsi": "Penyakit jamur utama mangga yang menyerang daun, bunga, dan buah. Penyakit paling merusak pada mangga saat panen dan pascapanen.",
+    "tingkatBahaya": "Tinggi",
+    "waktuKritis": "Saat berbunga dan musim hujan",
+    "sumberReferensi": "CABI, Postharvest Biology and Technology",
+    "iconEmoji": "🥭",
+    "gejala": {
+      "awal": "Bercak hitam kecil di ujung daun muda, inflorescence berbercak hitam.",
+      "lanjut": "Bercak meluas di daun dan bunga, gugur bunga, buah muda berbercak hitam.",
+      "parah": "Buah masak mengalami busuk hitam pasca panen dalam 2-3 hari."
+    },
+    "penanganan": {
+      "preventif": [
+        "Semprot fungisida preventif 2 minggu sebelum berbunga",
+        "Pangkas kanopi untuk meningkatkan sirkulasi udara"
+      ],
+      "organik": [
+        "Tembaga hidroksida 77 WP (2 g/L) preventif saat berbunga",
+        "Hot water treatment pascapanen: 55°C selama 5 menit"
+      ],
+      "kimia": [
+        "Azoxystrobin 250 SC (0.5 ml/L) saat anthesis",
+        "Propiconazole 250 EC (0.5 ml/L) kuratif",
+        "Prochloraz 45 EC (1 ml/L) untuk pascapanen"
+      ],
+      "darurat": "TINDAKAN DARURAT: Semprot azoxystrobin SEGERA. Panen buah masak lebih awal dan lakukan hot water treatment. Singkirkan semua buah jatuh dari bawah pohon."
+    }
+  },
+  {
+    "label": "busuk_buah_pisang",
+    "namaIndonesia": "Bercak Sigatoka Pisang",
+    "namaIlmiah": "Mycosphaerella fijiensis",
+    "jenis": "Penyakit",
+    "deskripsi": "Penyakit Black Sigatoka, ancaman terbesar pisang Cavendish di seluruh dunia. Menyebabkan pematangan dini dan busuk buah.",
+    "tingkatBahaya": "Tinggi",
+    "waktuKritis": "Sepanjang tahun, lebih intensif musim hujan",
+    "sumberReferensi": "INIBAP, Bioversity International",
+    "iconEmoji": "🍌",
+    "gejala": {
+      "awal": "Garis kuning pucat kecil di permukaan bawah daun sejajar tulang daun.",
+      "lanjut": "Garis berkembang menjadi bercak oval berwarna hitam dengan halo kuning.",
+      "parah": "Daun mengering dari bawah ke atas, pematangan tandan prematur."
+    },
+    "penanganan": {
+      "preventif": [
+        "Tanam varietas tahan: FHIA-01, FHIA-17",
+        "Pemangkasan daun terinfeksi rutin setiap 2 minggu",
+        "Rotasi fungisida dengan mekanisme aksi berbeda"
+      ],
+      "organik": [
+        "Minyak mineral 1-2% + tembaga hidroksida preventif",
+        "Pangkas dan musnahkan daun bergejala segera"
+      ],
+      "kimia": [
+        "Propiconazole 250 EC (0.5 ml/L) standar industri",
+        "Trifloxystrobin + Propiconazole (0.5 ml/L)",
+        "Azoxystrobin 250 SC (0.5 ml/L)"
+      ],
+      "darurat": "TINDAKAN DARURAT: Pangkas semua daun dengan gejala parah. Aplikasi fungisida sistemik SEGERA. Naikkan frekuensi semprot menjadi setiap 7 hari."
+    }
+  },
+  {
+    "label": "penggerek_jagung",
+    "namaIndonesia": "Penggerek Jagung Asia",
+    "namaIlmiah": "Ostrinia furnacalis",
+    "jenis": "Hama",
+    "deskripsi": "Hama utama jagung di Asia Tenggara. Larva menggerek batang menyebabkan tanaman patah dan membuka jalan masuk jamur aflatoksin.",
+    "tingkatBahaya": "Tinggi",
+    "waktuKritis": "Fase V6 hingga pengisian biji",
+    "sumberReferensi": "CIMMYT, Balitsereal",
+    "iconEmoji": "🌽",
+    "gejala": {
+      "awal": "Lubang-lubang kecil berjejer di daun muda akibat larva muda sebelum masuk batang.",
+      "lanjut": "Serbuk sisa gerekkan di ketiak daun, batang berlubang, tanaman mudah patah.",
+      "parah": "Batang patah di atas tongkol, tongkol cacat berlubang, infeksi aflatoksin."
+    },
+    "penanganan": {
+      "preventif": [
+        "Rotasi dengan non-graminae setiap 2 musim",
+        "Hancurkan sisa batang jagung setelah panen",
+        "Tanam serempak regional"
+      ],
+      "organik": [
+        "Bacillus thuringiensis kurstaki granul 5-10 granul/tanaman",
+        "Trichogramma evanescens pelepasan 50.000/ha/minggu",
+        "Minyak neem 5 ml/L ke titik tumbuh"
+      ],
+      "kimia": [
+        "Klorantraniliprol 200 SC (0.4 ml/L) ke titik tumbuh",
+        "Karbofuran 3G granul masukkan ke titik tumbuh",
+        "Spinosad 120 SC (0.5 ml/L)"
+      ],
+      "darurat": "TINDAKAN DARURAT: Masukkan karbofuran granul langsung ke dalam kornet daun. Kumpulkan dan hancurkan batang patah yang mengandung larva. Amankan tongkol dari infeksi Fusarium."
+    }
+  },
+  {
+    "label": "ulat_buah_tomat",
+    "namaIndonesia": "Ulat Buah Tomat",
+    "namaIlmiah": "Helicoverpa armigera",
+    "jenis": "Hama",
+    "deskripsi": "Hama polifag yang menyerang lebih dari 200 tanaman. Larva mengebor masuk ke dalam buah tomat, cabai, dan jagung. Sangat resisten terhadap insektisida konvensional.",
+    "tingkatBahaya": "Tinggi",
+    "waktuKritis": "Fase pembentukan dan pembesaran buah",
+    "sumberReferensi": "CABI, Global IPM Facility",
+    "iconEmoji": "🐛",
+    "gejala": {
+      "awal": "Telur putih kecil di daun dan kelopak bunga, larva muda makan daun.",
+      "lanjut": "Lubang masuk di bagian atas buah, kotoran hijau tua di sekitar lubang.",
+      "parah": "Buah berlubang besar, isi buah dimakan, busuk sekunder masuk."
+    },
+    "penanganan": {
+      "preventif": [
+        "Pasang perangkap pheromone untuk monitoring",
+        "Pertahankan parasitoid: Trichogramma pretiosum",
+        "Bungkus buah tomat saat diameter 2 cm"
+      ],
+      "organik": [
+        "Bacillus thuringiensis kurstaki 1.5-2 kg/ha pada larva L1-L2",
+        "NPV-Hz 2x10^6 PIB/ml",
+        "Spinosad 120 SC (0.5 ml/L)"
+      ],
+      "kimia": [
+        "Klorantraniliprol 200 SC (0.4 ml/L)",
+        "Indoxacarb 150 SC (0.5 ml/L)",
+        "Emamektin benzoat 5 SG (0.5 g/L)"
+      ],
+      "darurat": "TINDAKAN DARURAT: Semprot klorantraniliprol SEGERA ke bunga dan buah muda. Kumpulkan dan hancurkan semua buah berlubang. Panen awal buah yang sudah diserang."
+    }
+  },
+  {
+    "label": "grayak_tomat",
+    "namaIndonesia": "Penggerek Pucuk Tomat",
+    "namaIlmiah": "Tuta absoluta",
+    "jenis": "Hama",
+    "deskripsi": "Hama invasif yang masuk ke Indonesia sekitar 2015. Larva menggerek daun (leaf mining) dan buah tomat. Berkembang sangat cepat dan resisten banyak insektisida.",
+    "tingkatBahaya": "Tinggi",
+    "waktuKritis": "Sepanjang musim, terutama di greenhouse",
+    "sumberReferensi": "EPPO, CAB International",
+    "iconEmoji": "🍅",
+    "gejala": {
+      "awal": "Terowongan putih transparan di dalam mesofil daun, larva kecil hijau terlihat dalam terowongan.",
+      "lanjut": "Terowongan meluas, daun menggulung dan nekrotik, larva berpindah ke buah muda.",
+      "parah": "Buah berlubang dengan kotoran hitam, busuk sekunder, kehilangan hasil >90% di greenhouse."
+    },
+    "penanganan": {
+      "preventif": [
+        "Insect net 50 mesh wajib di greenhouse",
+        "Perangkap delta pheromone untuk monitoring populasi",
+        "Karantina ketat bibit masuk"
+      ],
+      "organik": [
+        "Bacillus thuringiensis kurstaki 2 kg/ha",
+        "Spinosad 120 SC (0.5 ml/L)",
+        "Pelepasan predator Macrolophus pygmaeus"
+      ],
+      "kimia": [
+        "Klorantraniliprol 200 SC (0.4 ml/L)",
+        "Emamektin benzoat 5 SG (0.4 g/L)",
+        "Cyromazine 75 WP (0.75 g/L) khusus leaf miner"
+      ],
+      "darurat": "TINDAKAN DARURAT: Aplikasi emamektin benzoat SEGERA. Potong dan bakar semua daun dengan terowongan. Pasang insect net darurat. Lapor ke BPTPH sebagai hama wajib lapor."
+    }
+  },
+  {
+    "label": "busuk_pangkal_batang",
+    "namaIndonesia": "Busuk Pangkal Batang",
+    "namaIlmiah": "Sclerotinia sclerotiorum",
+    "jenis": "Penyakit",
+    "deskripsi": "Jamur yang menyerang pangkal batang membentuk sklerotia hitam keras yang bertahan lama di tanah. Menyerang lebih dari 400 spesies tanaman.",
+    "tingkatBahaya": "Sedang",
+    "waktuKritis": "Suhu rendah 15-21°C dengan tanah lembab",
+    "sumberReferensi": "Sclerotinia Coordinated Agricultural Project",
+    "iconEmoji": "🍂",
+    "gejala": {
+      "awal": "Bercak basah berwarna coklat terang di pangkal batang setinggi tanah.",
+      "lanjut": "Jaringan batang lunak dan busuk, miselium putih tumbuh, sklerotia hitam kecil terbentuk.",
+      "parah": "Batang terpatah di titik busuk, tanaman rebah dan mati."
+    },
+    "penanganan": {
+      "preventif": [
+        "Hindari tanah selalu lembab, perbaiki drainase",
+        "Solarisasi tanah 4-6 minggu",
+        "Rotasi dengan sereal yang bukan host"
+      ],
+      "organik": [
+        "Aplikasi Coniothyrium minitans untuk parasitisasi sklerotia",
+        "Siram dengan Bacillus cereus",
+        "Perbaiki aerasi tanah"
+      ],
+      "kimia": [
+        "Iprodion 50 WP (2 g/L) preventif pada pangkal batang",
+        "Tebuconazole 250 EW (0.5 ml/L) kuratif sistemik",
+        "Boscalid + Pyraclostrobin SC (1 ml/L)"
+      ],
+      "darurat": "TINDAKAN DARURAT: Kurangi irigasi segera. Siram pangkal batang dengan iprodion konsentrasi tinggi. Kumpulkan dan musnahkan sklerotia dari tanah."
+    }
+  },
+  {
+    "label": "nematoda_akar",
+    "namaIndonesia": "Nematoda Akar Gada",
+    "namaIlmiah": "Meloidogyne incognita",
+    "jenis": "Hama",
+    "deskripsi": "Cacing mikroskopis yang membentuk gall (bengkak) pada akar tanaman. Mengganggu penyerapan air dan nutrisi.",
+    "tingkatBahaya": "Sedang",
+    "waktuKritis": "Suhu tanah 25-30°C, tanah berpasir",
+    "sumberReferensi": "Meloidogyne Species Identification, USDA",
+    "iconEmoji": "🌱",
+    "gejala": {
+      "awal": "Pertumbuhan lambat tidak merata, tanaman tampak kekurangan nutrisi meski dipupuk cukup.",
+      "lanjut": "Cabut tanaman: akar penuh bengkakan (gall/knot) putih padat berbentuk tasbih.",
+      "parah": "Tanaman layu permanen, kerdil ekstrem, akar membusuk karena infeksi sekunder."
+    },
+    "penanganan": {
+      "preventif": [
+        "Solarisasi tanah 4-6 minggu",
+        "Rotasi dengan tagetes (marigold) atau brassica",
+        "Gunakan varietas tahan nematoda"
+      ],
+      "organik": [
+        "Tanam Tagetes erecta kerapatan tinggi sebagai biofumigan",
+        "Aplikasi kitosan 2 g/L",
+        "Pasteuria penetrans parasitoid nematoda"
+      ],
+      "kimia": [
+        "Karbofuran 3 G (30 kg/ha) dalam alur tanam",
+        "Fosthiazate 10 G (40 kg/ha)",
+        "Oxamyl 24 L (3 ml/L) drench perakaran"
+      ],
+      "darurat": "TINDAKAN DARURAT: Cabut tanaman bergejala parah dan sterilkan lubang dengan kapur tohor. Aplikasi karbofuran granul di sekitar tanaman sehat."
+    }
+  },
+  {
+    "label": "bercak_bakteri",
+    "namaIndonesia": "Bercak Bakteri",
+    "namaIlmiah": "Xanthomonas campestris pv. vesicatoria",
+    "jenis": "Penyakit",
+    "deskripsi": "Penyakit bakteri yang menyerang daun, batang, dan buah tomat dan cabai. Disebarkan melalui percikan air hujan dan benih terinfeksi.",
+    "tingkatBahaya": "Sedang",
+    "waktuKritis": "Musim hujan, luka mekanis pada tanaman",
+    "sumberReferensi": "APS Disease Note, Balitsa",
+    "iconEmoji": "🍃",
+    "gejala": {
+      "awal": "Bercak kecil 1-3 mm berair dengan halo kuning di daun bawah.",
+      "lanjut": "Bercak mengering menjadi coklat tua dengan halo kuning melebar.",
+      "parah": "Defoliasi parah, buah berbercak koreng coklat tua menurunkan kualitas jual."
+    },
+    "penanganan": {
+      "preventif": [
+        "Gunakan benih bebas bakteri atau perlakukan dengan air panas 50°C selama 25 menit",
+        "Hindari kerja di kebun saat daun basah",
+        "Desinfeksi alat pangkas dengan alkohol 70%"
+      ],
+      "organik": [
+        "Tembaga hidroksida 77 WP (2.5 g/L) preventif setiap 7 hari",
+        "Streptomyces lydicus (Actinovate) 1 g/L"
+      ],
+      "kimia": [
+        "Tembaga oksiklorida 50 WP (3 g/L)",
+        "Streptomycin sulfat 20 SP (1 g/L)",
+        "Kasugamisin 2 SL (2 ml/L)"
+      ],
+      "darurat": "TINDAKAN DARURAT: Hentikan semua irigasi overhead. Potong dan musnahkan daun bergejala parah. Aplikasi tembaga hidroksida + streptomycin dalam 24 jam."
+    }
+  },
+  {
+    "label": "busuk_akar",
+    "namaIndonesia": "Busuk Akar Pythium",
+    "namaIlmiah": "Pythium aphanidermatum",
+    "jenis": "Penyakit",
+    "deskripsi": "Oomycete penyebab damping-off dan busuk akar. Berkembang pesat pada tanah tergenang dan overwatering.",
+    "tingkatBahaya": "Sedang",
+    "waktuKritis": "Fase persemaian, tanah selalu lembab",
+    "sumberReferensi": "Pythium Disease Management, UC IPM",
+    "iconEmoji": "🌱",
+    "gejala": {
+      "awal": "Batang bibit mengecil dan menghitam di pangkal (damping-off), bibit rebah mendadak.",
+      "lanjut": "Akar berwarna coklat kehitaman, lunak dan busuk saat ditekan.",
+      "parah": "Kematian massal bibit di persemaian, tanaman dewasa layu mendadak."
+    },
+    "penanganan": {
+      "preventif": [
+        "Gunakan media semai steril berbasis cocopeat + perlite",
+        "Jangan overwatering",
+        "Pastikan drainase sempurna di bedeng persemaian"
+      ],
+      "organik": [
+        "Trichoderma harzianum campurkan ke media semai 10 g/kg",
+        "Bacillus subtilis siram ke media tanam"
+      ],
+      "kimia": [
+        "Metalaksil-M 4% SL (1 ml/L) drench media semai",
+        "Propamokarb 722 SL (3 ml/L) khusus Pythium",
+        "Fosetil-Al 80 WP (2 g/L) sistemik"
+      ],
+      "darurat": "TINDAKAN DARURAT: Hentikan penyiraman segera. Buang semua bibit sakit beserta media. Sterilkan bak semai. Siram metalaksil-M pada bibit yang masih sehat."
+    }
+  },
+  {
+    "label": "hawar_bakteri",
+    "namaIndonesia": "Hawar Daun Bakteri",
+    "namaIlmiah": "Pseudomonas syringae pv. tomato",
+    "jenis": "Penyakit",
+    "deskripsi": "Penyakit bakteri yang menyerang sistem pembuluh dan jaringan daun tomat. Menghasilkan toksin coronatine yang mempengaruhi imunitas tanaman.",
+    "tingkatBahaya": "Sedang",
+    "waktuKritis": "Cuaca dingin dan hujan",
+    "sumberReferensi": "USDA APHIS, Phytopathology Journal",
+    "iconEmoji": "🍂",
+    "gejala": {
+      "awal": "Bercak nekrotik hitam kecil di daun dengan halo kuning.",
+      "lanjut": "Bercak bergabung membentuk nekrosis besar, batang berbercak hitam memanjang.",
+      "parah": "Kanker bakteri di batang, buah berbercak hitam superfisial menurunkan nilai jual."
+    },
+    "penanganan": {
+      "preventif": [
+        "Gunakan benih perlakuan panas",
+        "Hindari penyiraman sore hari",
+        "Jarak tanam lebar"
+      ],
+      "organik": [
+        "Tembaga hidroksida 77 WP (2 g/L) preventif",
+        "Bacillus subtilis QST 713 5 ml/L"
+      ],
+      "kimia": [
+        "Tembaga oksiklorida 50 WP (3 g/L) mingguan",
+        "Kasugamisin 2 SL (3 ml/L)",
+        "Streptomycin sulfat (1 g/L)"
+      ],
+      "darurat": "TINDAKAN DARURAT: Kurangi kelembaban. Pangkas bagian bergejala dengan alat steril. Aplikasi tembaga + antibiotik dalam 24 jam."
+    }
+  },
+  {
+    "label": "walang_sangit",
+    "namaIndonesia": "Walang Sangit",
+    "namaIlmiah": "Leptocorisa oratorius",
+    "jenis": "Hama",
+    "deskripsi": "Serangga penghisap bulir padi pada fase masak susu. Menghasilkan bau khas menyengat dan menyebabkan beras bercorak keputihan.",
+    "tingkatBahaya": "Sedang",
+    "waktuKritis": "Fase masak susu 7-10 hari setelah heading",
+    "sumberReferensi": "IRRI, Litbang Pertanian",
+    "iconEmoji": "🌾",
+    "gejala": {
+      "awal": "Serangga ramping coklat kehijauan berkelompok di malai padi berbunga.",
+      "lanjut": "Bulir padi berwarna kecoklatan, bercak nekrotik di sekitar embrio.",
+      "parah": "Gabah hampa atau chalky, kehilangan hasil 5-30%."
+    },
+    "penanganan": {
+      "preventif": [
+        "Bersihkan gulma grasses liar di pematang",
+        "Perangkap bangkai ikan asin digantung di atas tanaman",
+        "Monitor populasi dengan jarring serangga"
+      ],
+      "organik": [
+        "Ekstrak bawang putih 10% repelen",
+        "Perangkap bangkai hewani",
+        "Beauveria bassiana"
+      ],
+      "kimia": [
+        "Karbosulfan 25 EC (2 ml/L)",
+        "Deltamethrin 2.5 EC (1.5 ml/L) kontak cepat",
+        "Malathion 57 EC (2 ml/L)"
+      ],
+      "darurat": "TINDAKAN DARURAT: Semprot dengan malathion pagi hari saat serangga masih dingin. Pasang jaring halus di atas malai selama fase masak susu kritis."
+    }
+  },
+  {
+    "label": "sundep",
+    "namaIndonesia": "Sundep Padi",
+    "namaIlmiah": "Scirpophaga spp. larva damage",
+    "jenis": "Penyakit",
+    "deskripsi": "Gejala kerusakan pada fase vegetatif padi akibat larva penggerek batang. Daun tengah mati dan mudah dicabut karena batang telah digerek.",
+    "tingkatBahaya": "Sedang",
+    "waktuKritis": "Fase anakan aktif 2-6 minggu setelah tanam",
+    "sumberReferensi": "IRRI Rice Knowledge Bank",
+    "iconEmoji": "🌾",
+    "gejala": {
+      "awal": "Daun tengah rumpun padi menguning, tidak berkembang, berlubang kecil di pangkal.",
+      "lanjut": "Daun tengah mati berwarna coklat, mudah dicabut.",
+      "parah": "Beberapa anakan dalam satu rumpun mengalami deadheart."
+    },
+    "penanganan": {
+      "preventif": [
+        "Cabut rumpun bergejala sundep dan musnahkan",
+        "Tanam serempak untuk memutus siklus hama",
+        "Pelepasan parasitoid telur Trichogramma japonicum"
+      ],
+      "organik": [
+        "Bacillus thuringiensis kurstaki",
+        "Trichogramma japonicum 150.000/ha"
+      ],
+      "kimia": [
+        "Klorantraniliprol 200 SC (0.4 ml/L)",
+        "Karbofuran 3G sebelum gejala muncul"
+      ],
+      "darurat": "TINDAKAN DARURAT: Cabut dan musnahkan semua rumpun bergejala. Semprot klorantraniliprol pada rumpun sehat di sekitar."
+    }
+  },
+  {
+    "label": "kepik_hijau",
+    "namaIndonesia": "Kepik Hijau",
+    "namaIlmiah": "Nezara viridula",
+    "jenis": "Hama",
+    "deskripsi": "Serangga penghisap polong berwarna hijau cerah. Menginjeksikan enzim pencernaan ke dalam biji menyebabkan bercak dan penyusutan.",
+    "tingkatBahaya": "Sedang",
+    "waktuKritis": "Fase pengisian polong kedelai",
+    "sumberReferensi": "Balittan, Integrated Pest Management Review",
+    "iconEmoji": "🫘",
+    "gejala": {
+      "awal": "Serangga hijau dewasa di pucuk dan polong muda, bekas tusukan kecil pada polong.",
+      "lanjut": "Biji menciut dan berkerut, bercak coklat di permukaan biji.",
+      "parah": "Kehilangan 20-40% biji per polong, kualitas benih jelek."
+    },
+    "penanganan": {
+      "preventif": [
+        "Rotasi dengan non-legum",
+        "Pertahankan parasitoid Trissolcus basalis",
+        "Monitor dengan jaring serangga"
+      ],
+      "organik": [
+        "Kaolin clay 3% semprotkan ke polong",
+        "Sabun insektisida 2% untuk nimfa",
+        "Pelepasan Trissolcus basalis"
+      ],
+      "kimia": [
+        "Lambda-sihalotrin 25 EC (0.5 ml/L)",
+        "Karbosulfan 25 EC (1.5 ml/L)",
+        "Bifentrin 100 EC (0.5 ml/L)"
+      ],
+      "darurat": "TINDAKAN DARURAT: Aplikasi lambda-sihalotrin pagi hari. Semprot seluruh kanopi termasuk polong. Kumpulkan telur dan musnahkan."
+    }
+  },
+  {
+    "label": "penyakit_mosaic",
+    "namaIndonesia": "Virus Mosaik Timun",
+    "namaIlmiah": "Cucumber Mosaic Virus (CMV)",
+    "jenis": "Penyakit",
+    "deskripsi": "Salah satu virus tanaman dengan kisaran inang terluas lebih dari 1200 spesies. Tidak ada pengobatan untuk tanaman terinfeksi.",
+    "tingkatBahaya": "Tinggi",
+    "waktuKritis": "Sepanjang musim saat populasi kutu daun tinggi",
+    "sumberReferensi": "CMV-Virology Online",
+    "iconEmoji": "🥒",
+    "gejala": {
+      "awal": "Daun muda menunjukkan pola mosaik kuning-hijau tidak merata, permukaan bergelombang.",
+      "lanjut": "Daun muda mengalami filiform, bunga rontok, buah membentuk pola mosaik dan cacat.",
+      "parah": "Tanaman kerdil total, buah tidak terbentuk atau sangat cacat tidak layak jual."
+    },
+    "penanganan": {
+      "preventif": [
+        "Kendalikan vektor kutu daun secara agresif",
+        "Gunakan mulsa plastik perak",
+        "Hancurkan tanaman gulma inang CMV di sekitar lahan"
+      ],
+      "organik": [
+        "Semprotkan minyak mineral 1-2% untuk menghambat penularan",
+        "Sabun insektisida untuk mengurangi populasi vektor"
+      ],
+      "kimia": [
+        "Imidakloprid via drench untuk menekan kutu daun",
+        "Mineral oil 0.5% + insektisida"
+      ],
+      "darurat": "TINDAKAN DARURAT: Cabut dan musnahkan tanaman bergejala parah. Semprot minyak mineral ke tanaman sehat segera. Kendalikan kutu daun secara massal."
+    }
+  },
+  {
+    "label": "penyakit_downy_mildew",
+    "namaIndonesia": "Embun Bulu",
+    "namaIlmiah": "Peronospora spp.",
+    "jenis": "Penyakit",
+    "deskripsi": "Oomycete yang membentuk pertumbuhan berbulu abu-abu di balik daun. Berkembang pada kondisi lembab tinggi dan suhu rendah.",
+    "tingkatBahaya": "Sedang",
+    "waktuKritis": "Musim hujan, suhu 10-20°C, embun pagi",
+    "sumberReferensi": "Oomycete Molecular Genetics Network",
+    "iconEmoji": "🍇",
+    "gejala": {
+      "awal": "Bercak kuning pucat di permukaan atas daun berukuran 1-3 cm, tampak berminyak.",
+      "lanjut": "Di sisi bawah daun tumbuh sporangiophore berbulu abu-abu putih halus.",
+      "parah": "Defoliasi luas, buah juga terinfeksi menjadi keras dan berwarna coklat."
+    },
+    "penanganan": {
+      "preventif": [
+        "Irigasi pagi hari agar daun kering di siang hari",
+        "Hindari kebun terlindung dengan aliran udara buruk"
+      ],
+      "organik": [
+        "Tembaga hidroksida 77 WP (2 g/L) preventif efektif",
+        "Phosphonate fosetil-Al 80 WP (2.5 g/L)"
+      ],
+      "kimia": [
+        "Mandipropamid 250 SC (0.8 ml/L)",
+        "Dimethomorph 50 WP (1 g/L) sistemik",
+        "Metalaksil-M + Mankozeb (2.5 g/L)"
+      ],
+      "darurat": "TINDAKAN DARURAT: Aplikasi metalaksil-M + mankozeb dalam 24 jam. Kurangi kelembaban kanopi dengan pemangkasan daun bawah."
+    }
+  },
+  {
+    "label": "bercak_coklat",
+    "namaIndonesia": "Bercak Coklat Padi",
+    "namaIlmiah": "Cochliobolus miyabeanus",
+    "jenis": "Penyakit",
+    "deskripsi": "Penyakit jamur padi yang berkembang pada kondisi tanah miskin nutrisi terutama kekurangan kalium dan silika.",
+    "tingkatBahaya": "Sedang",
+    "waktuKritis": "Fase vegetatif, tanah kekurangan K dan Si",
+    "sumberReferensi": "IRRI, Phytopathology",
+    "iconEmoji": "🌾",
+    "gejala": {
+      "awal": "Bercak oval kecil 1-5 mm berwarna coklat dengan pusat abu-abu dan tepi coklat tua.",
+      "lanjut": "Bercak membesar, bergabung membentuk area nekrotik besar.",
+      "parah": "Bercak muncul di gabah, biji menciut, kecambah terinfeksi dari benih."
+    },
+    "penanganan": {
+      "preventif": [
+        "Pemupukan K dan Si sesuai rekomendasi",
+        "Perbaiki pH tanah asam dengan pengapuran",
+        "Gunakan benih bersertifikat"
+      ],
+      "organik": [
+        "Aplikasi abu sekam padi 500 kg/ha",
+        "Trichoderma harzianum seed treatment"
+      ],
+      "kimia": [
+        "Iprodion 50 WP (1.5 g/L) kuratif",
+        "Propiconazole 250 EC (0.5 ml/L)",
+        "Seed treatment Carbendazim 50 WP (2 g/kg benih)"
+      ],
+      "darurat": "TINDAKAN DARURAT: Aplikasi fungisida sistemik propiconazole segera. Berikan pupuk K tambahan dan silika cair jika tersedia."
+    }
+  },
+  {
+    "label": "busuk_tongkol",
+    "namaIndonesia": "Busuk Tongkol Jagung",
+    "namaIlmiah": "Gibberella zeae",
+    "jenis": "Penyakit",
+    "deskripsi": "Penyakit tongkol jagung yang menghasilkan mikotoksin berbahaya (DON, Zearalenone). Menyebabkan kerusakan kualitas biji dan risiko kesehatan.",
+    "tingkatBahaya": "Tinggi",
+    "waktuKritis": "Saat anthesis dan panen terlambat",
+    "sumberReferensi": "USDA Fusarium Head Blight, CIMMYT",
+    "iconEmoji": "🌽",
+    "gejala": {
+      "awal": "Miselium merah muda tumbuh di antara biji dan kelobot, dimulai dari ujung tongkol.",
+      "lanjut": "Biji berwarna merah muda hingga coklat, kelobot berbercak coklat basah.",
+      "parah": "Seluruh tongkol busuk, kontaminasi mikotoksin tinggi berbahaya."
+    },
+    "penanganan": {
+      "preventif": [
+        "Tanam varietas tahan Gibberella",
+        "Panen tepat waktu saat kadar air biji 25-30%",
+        "Keringkan segera setelah panen hingga KA <14%"
+      ],
+      "organik": [
+        "Trichoderma harzianum semprot ke bunga saat anthesis",
+        "Bacillus subtilis semprot tongkol awal"
+      ],
+      "kimia": [
+        "Metkonazol 60 EC (1 ml/L) semprot ke bunga saat anthesis",
+        "Propiconazole 250 EC (0.5 ml/L)",
+        "Thiram 80 WP seed treatment"
+      ],
+      "darurat": "TINDAKAN DARURAT: Panen segera semua jagung bergejala. JANGAN gunakan biji terinfeksi untuk pakan tanpa analisis mikotoksin. Keringkan segera ke KA <14%."
+    }
+  },
+  {
+    "label": "hawar_upih_daun",
+    "namaIndonesia": "Hawar Upih Daun Padi",
+    "namaIlmiah": "Rhizoctonia solani",
+    "jenis": "Penyakit",
+    "deskripsi": "Penyakit jamur soil-borne yang menyerang pangkal batang dan upih daun padi. Terkait erat dengan pemupukan nitrogen tinggi.",
+    "tingkatBahaya": "Sedang",
+    "waktuKritis": "Fase anakan maksimum, sawah tergenang, suhu 28-32°C",
+    "sumberReferensi": "IRRI, Plant Disease Management",
+    "iconEmoji": "🌾",
+    "gejala": {
+      "awal": "Bercak oval abu-abu kehijauan setinggi genangan air di upih daun bagian bawah.",
+      "lanjut": "Bercak membesar dan naik ke daun atas, warna berubah abu-abu coklat.",
+      "parah": "Upih dan daun mengering dari bawah, tanaman rebah."
+    },
+    "penanganan": {
+      "preventif": [
+        "Kurangi dosis pupuk nitrogen di bawah ambang anjuran",
+        "Perbaiki sirkulasi air irigasi",
+        "Jaga kerapatan tanaman tidak terlalu tinggi"
+      ],
+      "organik": [
+        "Trichoderma harzianum aplikasi ke tanah",
+        "Bacillus subtilis siram ke air irigasi masuk",
+        "Silika cair 2 ml/L"
+      ],
+      "kimia": [
+        "Hexakonazol 5 EC (1 ml/L) triazol sistemik",
+        "Pencycuron 250 SC (1 ml/L) khusus Rhizoctonia",
+        "Validamisin 3 SL (2 ml/L)"
+      ],
+      "darurat": "TINDAKAN DARURAT: Kurangi pemupukan nitrogen segera. Semprot upih daun dengan validamisin atau hexakonazol. Atur irigasi intermittent."
+    }
+  },
+  {
+    "label": "phytoplasma",
+    "namaIndonesia": "Fitoplasma Tanaman",
+    "namaIlmiah": "Phytoplasma spp.",
+    "jenis": "Penyakit",
+    "deskripsi": "Organisme prokariot yang hidup di floem. Ditularkan oleh wereng daun. Menyebabkan malformasi parah seperti virescence, phyllody, dan witches broom.",
+    "tingkatBahaya": "Tinggi",
+    "waktuKritis": "Sepanjang musim saat populasi leafhopper tinggi",
+    "sumberReferensi": "IRPCM Phytoplasma Working Team",
+    "iconEmoji": "🌸",
+    "gejala": {
+      "awal": "Pucuk tanaman kerdil dan berwarna kuning pucat, internode memendek drastis.",
+      "lanjut": "Virescence bunga berubah hijau, phyllody kelopak berubah jadi daun kecil.",
+      "parah": "Witches broom percabangan sapu rambut, tanaman steril total."
+    },
+    "penanganan": {
+      "preventif": [
+        "Kendalikan vektor wereng daun secara agresif",
+        "Karantina ketat bibit",
+        "Cabut dan bakar tanaman bergejala sesegera mungkin"
+      ],
+      "organik": [
+        "Kontrol vektor dengan minyak neem 3 ml/L",
+        "Sabun insektisida untuk nimfa leafhopper"
+      ],
+      "kimia": [
+        "Oxytetracycline 32.5 SP (1 g/L) injeksi batang",
+        "Imidakloprid via drench untuk mengendalikan vektor",
+        "Thiamethoxam 25 WG (0.4 g/L)"
+      ],
+      "darurat": "TINDAKAN DARURAT: Cabut dan bakar SEMUA tanaman bergejala. Kendalikan leafhopper secara massal. Injeksi oxytetracycline pada tanaman sehat berharga."
+    }
+  },
+  {
+    "label": "busuk_buah_pepaya",
+    "namaIndonesia": "Busuk Buah Pepaya",
+    "namaIlmiah": "Phytophthora palmivora",
+    "jenis": "Penyakit",
+    "deskripsi": "Oomycete yang menyebabkan busuk buah pepaya dimulai dari ujung bawah. Sangat merusak pada kondisi genangan air.",
+    "tingkatBahaya": "Sedang",
+    "waktuKritis": "Musim hujan, tanah tergenang",
+    "sumberReferensi": "CABI, Phytophthora Disease Center",
+    "iconEmoji": "🍈",
+    "gejala": {
+      "awal": "Bercak basah berwarna coklat tua di ujung bawah buah, meluas dengan cepat.",
+      "lanjut": "Buah membusuk lunak berwarna coklat kehitaman, miselium putih terlihat.",
+      "parah": "Seluruh buah busuk dalam 3-5 hari, jatuh sebelum masak."
+    },
+    "penanganan": {
+      "preventif": [
+        "Tanam di tempat dengan drainase baik",
+        "Mulsa plastik untuk mencegah percikan tanah",
+        "Semprot fungisida preventif sebelum musim hujan"
+      ],
+      "organik": [
+        "Tembaga oksiklorida 50 WP (3 g/L)",
+        "Fosetil-Al 80 WP (2.5 g/L) sistemik"
+      ],
+      "kimia": [
+        "Metalaksil-M 4% SL (1.5 ml/L)",
+        "Propamokarb 722 SL (3 ml/L) drench tanah"
+      ],
+      "darurat": "TINDAKAN DARURAT: Panen semua buah bergejala segera. Semprot metalaksil-M ke buah yang tersisa dan pangkal batang. Perbaiki drainase segera."
+    }
+  },
+  {
+    "label": "embun_jelaga",
+    "namaIndonesia": "Embun Jelaga",
+    "namaIlmiah": "Capnodium spp.",
+    "jenis": "Penyakit",
+    "deskripsi": "Jamur saprofit yang tumbuh di atas embun madu hasil sekresi serangga penghisap. Menghambat fotosintesis meski tidak menginfeksi jaringan langsung.",
+    "tingkatBahaya": "Sedang",
+    "waktuKritis": "Kapanpun populasi serangga penghisap tinggi",
+    "sumberReferensi": "Sooty Mould Taxonomy, Mycologia",
+    "iconEmoji": "🌿",
+    "gejala": {
+      "awal": "Lapisan hitam tipis seperti jelaga di permukaan atas daun, mudah terhapus.",
+      "lanjut": "Lapisan semakin tebal dan luas, mengurangi penetrasi cahaya fotosintesis.",
+      "parah": "Seluruh permukaan tanaman tertutup jelaga hitam tebal, pertumbuhan terhambat."
+    },
+    "penanganan": {
+      "preventif": [
+        "Kendalikan serangga penghasil embun madu",
+        "Kendalikan populasi semut yang melindungi serangga",
+        "Semprot air bertekanan tinggi"
+      ],
+      "organik": [
+        "Larutan sabun cuci 1% untuk melarutkan jelaga",
+        "Minyak neem 2 ml/L"
+      ],
+      "kimia": [
+        "Tembaga fungisida + insektisida untuk jelaga dan hama sekaligus",
+        "Hortikultura oil 1-2%"
+      ],
+      "darurat": "TINDAKAN DARURAT: Atasi dulu serangga penghasil embun madu. Setelah terkendali, semprot minyak hortikultura 1.5% untuk melarutkan jelaga."
+    }
+  },
+  {
+    "label": "penggerek_polong",
+    "namaIndonesia": "Penggerek Polong Kedelai",
+    "namaIlmiah": "Etiella zinckenella",
+    "jenis": "Hama",
+    "deskripsi": "Hama penggerek polong kedelai yang menyebabkan kerusakan langsung pada biji. Larva masuk ke polong muda dan memakan biji yang berkembang.",
+    "tingkatBahaya": "Sedang",
+    "waktuKritis": "Fase polong muda hingga pengisian biji",
+    "sumberReferensi": "Balittan, AVRDC",
+    "iconEmoji": "🫘",
+    "gejala": {
+      "awal": "Lubang kecil pada polong muda dengan serbuk sisa gerekkan, kotoran putih krem.",
+      "lanjut": "Polong mengempis di tempat biji digerek, biji berlubang dan cacat.",
+      "parah": "20-40% polong terinfestasi, kehilangan hasil signifikan."
+    },
+    "penanganan": {
+      "preventif": [
+        "Tanam lebih awal untuk menghindari puncak populasi",
+        "Pertahankan parasitoid Habrobracon hebetor"
+      ],
+      "organik": [
+        "Bacillus thuringiensis kurstaki 2 kg/ha",
+        "Spinosad 120 SC (0.5 ml/L)"
+      ],
+      "kimia": [
+        "Klorantraniliprol 200 SC (0.4 ml/L)",
+        "Lambda-sihalotrin 25 EC (0.5 ml/L)",
+        "Spinosad 120 SC (0.5 ml/L) rotasi"
+      ],
+      "darurat": "TINDAKAN DARURAT: Semprot klorantraniliprol pada fase awal pembentukan polong. Kumpulkan dan musnahkan polong yang sudah terinfestasi."
+    }
+  },
+  {
+    "label": "busuk_kering",
+    "namaIndonesia": "Busuk Kering Kentang",
+    "namaIlmiah": "Fusarium solani var. coeruleum",
+    "jenis": "Penyakit",
+    "deskripsi": "Penyakit storage pada umbi kentang. Fusarium menginfeksi luka panen dan menyebabkan busuk kering internal yang menurunkan kualitas.",
+    "tingkatBahaya": "Sedang",
+    "waktuKritis": "Saat panen dan penyimpanan, kelembaban tinggi",
+    "sumberReferensi": "Fusarium Dry Rot Research, USDA ARS",
+    "iconEmoji": "🥔",
+    "gejala": {
+      "awal": "Bercak coklat pada kulit umbi di sekitar luka panen, kulit sedikit cekung.",
+      "lanjut": "Jaringan internal berwarna coklat kering dan mengempis, rongga internal terbentuk.",
+      "parah": "Umbi mengkerut total, interior penuh miselium putih."
+    },
+    "penanganan": {
+      "preventif": [
+        "Panen hati-hati untuk meminimalkan luka mekanis",
+        "Curing umbi: simpan 10-15°C dan RH 95% selama 2 minggu",
+        "Seed treatment benih dengan fungisida sebelum tanam"
+      ],
+      "organik": [
+        "Seed treatment Trichoderma harzianum",
+        "Bacillus subtilis seed treatment",
+        "Curing segera setelah panen"
+      ],
+      "kimia": [
+        "Thiabendazole 450 SC seed treatment (5 ml/kg benih)",
+        "Fludioxonil 25 SC seed treatment",
+        "Imazalil 50 EC celupan umbi (1 ml/L)"
+      ],
+      "darurat": "TINDAKAN DARURAT: Pisahkan semua umbi bergejala. Tingkatkan ventilasi gudang. Celupkan umbi sehat dalam thiabendazole sebelum disimpan kembali."
+    }
+  },
+  {
+    "label": "tungro",
+    "namaIndonesia": "Tungro Padi",
+    "namaIlmiah": "Rice Tungro Bacilliform Virus + Rice Tungro Spherical Virus",
+    "jenis": "Penyakit",
+    "deskripsi": "Penyakit virus padi paling merusak di Asia Tenggara. Ditularkan oleh wereng hijau. Tidak ada pengobatan.",
+    "tingkatBahaya": "Tinggi",
+    "waktuKritis": "Fase anakan aktif, populasi wereng hijau tinggi",
+    "sumberReferensi": "IRRI Tungro Program",
+    "iconEmoji": "🌾",
+    "gejala": {
+      "awal": "Daun menguning dari ujung ke pangkal, pertumbuhan terhambat.",
+      "lanjut": "Warna oranye kekuningan khas tungro, tanaman kerdil ekstrem.",
+      "parah": "Bulir hampa total, malai tidak keluar, tanaman mati sebelum heading."
+    },
+    "penanganan": {
+      "preventif": [
+        "Tanam varietas tahan tungro: Inpari 7, Inpari 8",
+        "Tanam serempak dengan petani sekitar",
+        "Kendalikan vektor wereng hijau sejak dini"
+      ],
+      "organik": [
+        "Pengendalian wereng hijau dengan minyak neem",
+        "Beauveria bassiana untuk wereng hijau"
+      ],
+      "kimia": [
+        "Imidakloprid 200 SL (0.5 ml/L) anti-wereng hijau",
+        "Thiamethoxam 25 WG (0.4 g/L)",
+        "Buprofezin 25 WP (1 g/L)"
+      ],
+      "darurat": "TINDAKAN DARURAT: Cabut dan musnahkan SEMUA tanaman bergejala tungro. Semprot insektisida sistemik ke seluruh hamparan. Koordinasikan tanam serempak musim berikutnya."
+    }
+  },
+  {
+    "label": "busuk_umbi_bawang",
+    "namaIndonesia": "Busuk Umbi Bawang",
+    "namaIlmiah": "Fusarium oxysporum f.sp. cepae",
+    "jenis": "Penyakit",
+    "deskripsi": "Penyakit layu fusarium spesifik pada bawang yang menyebabkan busuk pangkal umbi. Patogen tular tanah yang sangat persisten.",
+    "tingkatBahaya": "Tinggi",
+    "waktuKritis": "Suhu tanah >28°C, fase pematangan umbi",
+    "sumberReferensi": "Balitsa, AVRDC",
+    "iconEmoji": "🧅",
+    "gejala": {
+      "awal": "Daun bawang menguning dari ujung secara bertahap, pertumbuhan lambat.",
+      "lanjut": "Pangkal umbi membusuk berwarna coklat kemerahan, akar mengering.",
+      "parah": "Umbi membusuk total dari pangkal ke atas, tanaman roboh."
+    },
+    "penanganan": {
+      "preventif": [
+        "Rendam umbi bibit: Thiram 80 WP 2 g/L selama 15 menit",
+        "Solarisasi tanah 4-6 minggu",
+        "Rotasi non-allium minimal 3 tahun"
+      ],
+      "organik": [
+        "Seed treatment Trichoderma harzianum",
+        "Bacillus subtilis GB03 siram perakaran"
+      ],
+      "kimia": [
+        "Thiophanate methyl 70 WP (1.5 g/L) drench akar",
+        "Carbendazim 50 WP (1 g/L) seed treatment",
+        "Fludioxonil 25 SC seed treatment"
+      ],
+      "darurat": "TINDAKAN DARURAT: Cabut tanaman bergejala parah. Siram lubang bekas dengan kapur tohor dan Thiophanate methyl. Hentikan irigasi berlebih."
+    }
+  },
+  {
+    "label": "bercak_daun_jagung",
+    "namaIndonesia": "Bercak Daun Jagung",
+    "namaIlmiah": "Bipolaris maydis",
+    "jenis": "Penyakit",
+    "deskripsi": "Southern Corn Leaf Blight yang menyebabkan kehilangan hasil 10-40% pada kondisi epidemi.",
+    "tingkatBahaya": "Sedang",
+    "waktuKritis": "Musim hujan, suhu 20-30°C, kelembaban >90%",
+    "sumberReferensi": "CIMMYT, Phytopathology",
+    "iconEmoji": "🌽",
+    "gejala": {
+      "awal": "Bercak oval kecil 1-2 cm coklat tan dengan tepi kekuningan di daun bagian bawah.",
+      "lanjut": "Bercak meluas memanjang sejajar tulang daun, berwarna coklat tan.",
+      "parah": "Bercak bergabung membentuk hawar luas, seluruh daun mengering dari bawah."
+    },
+    "penanganan": {
+      "preventif": [
+        "Tanam hibrida tahan dengan ketahanan baik",
+        "Sanitasi sisa panen",
+        "Rotasi dengan kedelai atau kacang tanah"
+      ],
+      "organik": [
+        "Trichoderma harzianum aplikasi ke tanah",
+        "Tembaga hidroksida preventif di musim hujan"
+      ],
+      "kimia": [
+        "Propiconazole 250 EC (0.5 ml/L)",
+        "Azoxystrobin 250 SC (0.5 ml/L) preventif",
+        "Tebuconazole 250 EC (0.5 ml/L)"
+      ],
+      "darurat": "TINDAKAN DARURAT: Aplikasi propiconazole SEGERA pada gejala pertama. Semprot dari daun bawah ke atas. Pastikan tanaman tidak kekurangan kalium."
+    }
+  },
+  {
+    "label": "alternaria_tomat",
+    "namaIndonesia": "Bercak Alternaria Tomat",
+    "namaIlmiah": "Alternaria solani",
+    "jenis": "Penyakit",
+    "deskripsi": "Early Blight yang menyerang tomat dan kentang. Bercak khas dengan zona konsentrik seperti sasaran tembak. Diperparah oleh kekurangan nitrogen dan kalium.",
+    "tingkatBahaya": "Sedang",
+    "waktuKritis": "Musim hujan, tanaman lebih tua dan stres nutrisi",
+    "sumberReferensi": "APS Early Blight, Cornell Plant Pathology",
+    "iconEmoji": "🍅",
+    "gejala": {
+      "awal": "Bercak coklat gelap berdiameter 2-4 mm dengan zona konsentrik di daun tua bawah.",
+      "lanjut": "Bercak meluas dengan halo kuning tegas, daun tua gugur prematur dari bawah.",
+      "parah": "Batang juga terinfeksi collar rot, buah berbercak hitam cekung di sekitar kelopak."
+    },
+    "penanganan": {
+      "preventif": [
+        "Pastikan nutrisi N dan K cukup",
+        "Hindari penyiraman dari atas",
+        "Mulsa untuk mencegah percikan tanah",
+        "Rotasi tanaman 3-4 tahun"
+      ],
+      "organik": [
+        "Tembaga hidroksida 77 WP (2 g/L) preventif mingguan",
+        "Bacillus subtilis QST 713 5 ml/L"
+      ],
+      "kimia": [
+        "Klorotalonil 75 WP (2 g/L) preventif luas",
+        "Difenokonazol 250 EC (0.5 ml/L) kuratif sistemik",
+        "Azoxystrobin + Difenokonazol 0.75 ml/L"
+      ],
+      "darurat": "TINDAKAN DARURAT: Potong semua daun bawah bergejala. Aplikasi difenokonazol dalam 24 jam. Berikan pupuk daun NPK segera."
+    }
+  },
+  {
+    "label": "kanker_batang",
+    "namaIndonesia": "Kanker Batang Citrus",
+    "namaIlmiah": "Xanthomonas axonopodis pv. citri",
+    "jenis": "Penyakit",
+    "deskripsi": "Penyakit bakteri karantina yang menyerang seluruh jenis jeruk. Termasuk OPTK A1 dan wajib dilaporkan ke BPTPH.",
+    "tingkatBahaya": "Tinggi",
+    "waktuKritis": "Saat tunas daun muda keluar, cuaca hujan dan angin",
+    "sumberReferensi": "BBTPH, USDA APHIS, EPPO",
+    "iconEmoji": "🍊",
+    "gejala": {
+      "awal": "Bercak kecil berair di daun muda, ranting, dan buah muda, dikelilingi halo kuning.",
+      "lanjut": "Bercak berubah menjadi koreng menonjol kasar berwarna coklat.",
+      "parah": "Koreng besar di batang, gugur daun dan buah masif."
+    },
+    "penanganan": {
+      "preventif": [
+        "Gunakan bibit berlabel bebas kanker batang",
+        "Semprotkan tembaga preventif setiap tunas baru keluar",
+        "Desinfeksi semua alat pangkas",
+        "Pasang windbreak untuk mengurangi penularan melalui angin"
+      ],
+      "organik": [
+        "Tembaga hidroksida 77 WP (2.5 g/L) preventif ketat"
+      ],
+      "kimia": [
+        "Tembaga oksiklorida 50 WP (3 g/L) standar industri",
+        "Kasugamisin 2 SL (3 ml/L) kombinasi dengan tembaga",
+        "Streptomycin sulfat 20 SP (1 g/L)"
+      ],
+      "darurat": "TINDAKAN DARURAT: WAJIB LAPOR ke BPTPH karena OPTK A1. Pangkas dan BAKAR semua bagian bergejala. Karantina lahan, larang perpindahan bibit dan buah."
+    }
+  },
+  {
+    "label": "penyakit_antraknosa_cabe",
+    "namaIndonesia": "Patek / Antraknosa Cabai",
+    "namaIlmiah": "Colletotrichum acutatum",
+    "jenis": "Penyakit",
+    "deskripsi": "Penyakit jamur utama cabai merah di Indonesia, dikenal petani dengan sebutan patek. Menyerang buah hampir masak saat musim hujan.",
+    "tingkatBahaya": "Tinggi",
+    "waktuKritis": "Buah berwarna orange-merah, musim hujan",
+    "sumberReferensi": "Balitsa, AVRDC WorldVeg",
+    "iconEmoji": "🌶️",
+    "gejala": {
+      "awal": "Bercak hitam kecil cekung di permukaan buah cabai semi masak, tampak basah abu-abu.",
+      "lanjut": "Bercak meluas, massa spora oranye-salmon muncul di pusat bercak.",
+      "parah": "Buah membusuk total, mengering menjadi jerami."
+    },
+    "penanganan": {
+      "preventif": [
+        "Tanam varietas tahan seperti Lado F1, Prabu F1",
+        "Hindari kontak buah dengan tanah langsung",
+        "Panen rutin 2-3 hari sekali"
+      ],
+      "organik": [
+        "Tembaga hidroksida 77 WP (2 g/L) semprotkan ke buah",
+        "Minyak neem + perekat",
+        "Trichoderma asperellum"
+      ],
+      "kimia": [
+        "Azoxystrobin 250 SC (0.5 ml/L) standar emas",
+        "Difenokonazol 250 EC (0.5 ml/L) bergantian",
+        "Klorotalonil 75 WP (2 g/L) preventif luas"
+      ],
+      "darurat": "TINDAKAN DARURAT: Panen SEGERA semua buah yang ada tanda hitam. Semprot azoxystrobin dosis tinggi dalam 24 jam. Ulangi tiap 5-7 hari selama musim hujan."
+    }
+  },
+  {
+    "label": "belalang_kembara",
+    "namaIndonesia": "Belalang Kembara",
+    "namaIlmiah": "Locusta migratoria",
+    "jenis": "Hama",
+    "deskripsi": "Serangga migratory yang membentuk kawanan besar mampu memakan seluruh vegetasi dalam hitungan jam. Ancaman skala nasional.",
+    "tingkatBahaya": "Tinggi",
+    "waktuKritis": "Musim kemarau, fase gregarius saat populasi padat",
+    "sumberReferensi": "FAO EMPRES, Locust Watch",
+    "iconEmoji": "🦗",
+    "gejala": {
+      "awal": "Serangga tunggal fase solitaria hijau coklat mulai makan di tepi lahan.",
+      "lanjut": "Kawanan kecil terbentuk, kerusakan daun meningkat drastis.",
+      "parah": "Kawanan besar menutupi seluruh lahan, semua tanaman dimakan habis dalam 1-3 jam."
+    },
+    "penanganan": {
+      "preventif": [
+        "Laporkan keberadaan belalang ke BPTPH segera",
+        "Monitor perkembangan kawanan melalui sistem FAO",
+        "Bajak lahan saat tidak ada tanaman"
+      ],
+      "organik": [
+        "Metarhizium acridum Green Muscle biopestisida spesifik belalang",
+        "Beauveria bassiana untuk pengendalian nimfa"
+      ],
+      "kimia": [
+        "Malathion ULV 500 ml/ha aplikasi aerial",
+        "Chlorpyrifos 240 EC barrier spray",
+        "Fenitrothion ULV 500 ml/ha"
+      ],
+      "darurat": "TINDAKAN DARURAT: Hubungi BPTPH dan Dinas Pertanian SEGERA. Tutup tanaman berharga dengan insect net darurat. Koordinasikan pengendalian massal dengan petani tetangga."
+    }
+  },
+  {
+    "label": "ulat_perusak_daun",
+    "namaIndonesia": "Ulat Perusak Daun",
+    "namaIlmiah": "Plutella xylostella",
+    "jenis": "Hama",
+    "deskripsi": "Hama utama tanaman kubis-kubisan. Larva kecil berwarna hijau pucat memakan jaringan daun dari bawah meninggalkan lapisan epidermis transparan.",
+    "tingkatBahaya": "Sedang",
+    "waktuKritis": "Sepanjang musim, suhu 20-30°C",
+    "sumberReferensi": "DBM IPM Working Group, AVRDC",
+    "iconEmoji": "🐛",
+    "gejala": {
+      "awal": "Lubang kecil transparan di daun dengan lapisan tipis epidermis sisa.",
+      "lanjut": "Lubang membesar, larva hijau 1 cm terlihat saat daun dibalik.",
+      "parah": "Daun berlubang besar, hanya tulang daun tersisa, kepala kubis tidak terbentuk."
+    },
+    "penanganan": {
+      "preventif": [
+        "Rotasi dengan non-brassica setiap 1-2 musim",
+        "Pasang jaring serangga di persemaian",
+        "Monitor telur dan larva setiap 3 hari"
+      ],
+      "organik": [
+        "Bacillus thuringiensis var. kurstaki 1.5 kg/ha pada larva muda",
+        "Spinosad 120 SC (0.5 ml/L)",
+        "Minyak neem 3 ml/L"
+      ],
+      "kimia": [
+        "Klorantraniliprol 200 SC (0.4 ml/L)",
+        "Emamektin benzoat 5 SG (0.3 g/L) untuk larva besar",
+        "Indoxacarb 150 SC (0.5 ml/L)"
+      ],
+      "darurat": "TINDAKAN DARURAT: Aplikasi spinosad atau klorantraniliprol segera pada malam hari. Semprot balik daun untuk memastikan penetrasi."
+    }
+  },
+  {
+    "label": "kutu_sisik",
+    "namaIndonesia": "Kutu Sisik",
+    "namaIlmiah": "Aspidiotus destructor",
+    "jenis": "Hama",
+    "deskripsi": "Serangga tak bersayap yang menempel permanen di batang dan daun dilindungi lapisan sisik lilin keras. Mengisap floem menyebabkan klorosis.",
+    "tingkatBahaya": "Sedang",
+    "waktuKritis": "Musim kemarau, tanaman stres",
+    "sumberReferensi": "CABI Scale Insects, NAPPO",
+    "iconEmoji": "🌴",
+    "gejala": {
+      "awal": "Bintik-bintik putih/coklat datar menempel di batang dan permukaan bawah daun.",
+      "lanjut": "Koloni meluas, daun menguning di area sekitar koloni, jelaga terbentuk.",
+      "parah": "Ranting mengering, daun rontok, tanaman melemah."
+    },
+    "penanganan": {
+      "preventif": [
+        "Monitor rutin batang dan balik daun setiap 2 minggu",
+        "Pertahankan musuh alami Aphytis melinus"
+      ],
+      "organik": [
+        "Minyak hortikultura 1-2% menutup spirakulum",
+        "Sabun insektisida 3% efektif pada nimfa fase crawlers"
+      ],
+      "kimia": [
+        "Spirotetramat 150 OD (1 ml/L) sistemik",
+        "Buprofezin 25 WP (1 g/L) IGR",
+        "Chlorpyrifos + minyak (1.5 ml/L + 1%)"
+      ],
+      "darurat": "TINDAKAN DARURAT: Pangkas ranting dengan infestasi padat dan musnahkan. Aplikasi minyak hortikultura konsentrasi penuh ke seluruh permukaan tanaman."
+    }
+  }
+]
