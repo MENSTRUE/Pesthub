@@ -26,7 +26,7 @@ import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.platform.LocalLifecycleOwner
+import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -96,7 +96,7 @@ private fun ScanContent(
                     val previewUC   = Preview.Builder().build()
                         .also { it.setSurfaceProvider(preview.surfaceProvider) }
                     val analyzer    = ImageAnalysis.Builder()
-                        .setTargetResolution(android.util.Size(640, 640))
+                        .setTargetAspectRatio(AspectRatio.RATIO_4_3)
                         .setBackpressureStrategy(ImageAnalysis.STRATEGY_KEEP_ONLY_LATEST)
                         .setOutputImageFormat(ImageAnalysis.OUTPUT_IMAGE_FORMAT_RGBA_8888)
                         .build()
@@ -127,20 +127,20 @@ private fun ScanContent(
         if (state.detections.isNotEmpty()) {
             Canvas(modifier = Modifier.fillMaxSize()) {
                 state.detections.forEach { det ->
-                    val bb     = det.boundingBox
-                    val sX     = size.width  / 640f
-                    val sY     = size.height / 640f
-                    val color  = when (det.pestInfo?.tingkatBahayaEnum ?: TingkatBahaya.SEDANG) {
-                        TingkatBahaya.AMAN   -> Color(0xFF2ECC71)
+                    val bb = det.boundingBox
+                    val sX = size.width / 640f
+                    val sY = size.height / 640f
+                    val color = when (det.pestInfo?.tingkatBahayaEnum ?: TingkatBahaya.SEDANG) {
+                        TingkatBahaya.AMAN -> Color(0xFF2ECC71)
                         TingkatBahaya.SEDANG -> Color(0xFFF39C12)
                         TingkatBahaya.TINGGI -> Color(0xFFE74C3C)
                     }
                     drawRoundRect(
-                        color        = color,
-                        topLeft      = Offset(bb.left * sX, bb.top * sY),
-                        size         = Size((bb.right - bb.left) * sX, (bb.bottom - bb.top) * sY),
+                        color = color,
+                        topLeft = Offset(bb.left * sX, bb.top * sY),
+                        size = Size((bb.right - bb.left) * sX, (bb.bottom - bb.top) * sY),
                         cornerRadius = CornerRadius(8f),
-                        style        = Stroke(width = 2.dp.toPx())
+                        style = Stroke(width = 2.dp.toPx())
                     )
                 }
             }
@@ -150,38 +150,38 @@ private fun ScanContent(
                 val w = constraints.maxWidth.toFloat()
                 val h = constraints.maxHeight.toFloat()
                 state.detections.forEach { det ->
-                    val bb   = det.boundingBox
-                    val lx   = (bb.left / 640f) * w
-                    val ty   = (bb.top  / 640f) * h
+                    val bb = det.boundingBox
+                    val lx = (bb.left / 640f) * w
+                    val ty = (bb.top / 640f) * h
                     val conf = (det.confidence * 100).toInt()
-                    val col  = when (det.pestInfo?.tingkatBahayaEnum ?: TingkatBahaya.SEDANG) {
-                        TingkatBahaya.AMAN   -> Color(0xFF2ECC71)
+                    val col = when (det.pestInfo?.tingkatBahayaEnum ?: TingkatBahaya.SEDANG) {
+                        TingkatBahaya.AMAN -> Color(0xFF2ECC71)
                         TingkatBahaya.SEDANG -> Color(0xFFF39C12)
                         TingkatBahaya.TINGGI -> Color(0xFFE74C3C)
                     }
                     Surface(
-                        shape    = RoundedCornerShape(6.dp),
-                        color    = Color.Black.copy(alpha = 0.8f),
+                        shape = RoundedCornerShape(6.dp),
+                        color = Color.Black.copy(alpha = 0.8f),
                         modifier = Modifier
                             .absoluteOffset(lx.dp / 3f, ty.dp / 3f)
                             .clickable { viewModel.onDetectionTapped(det) }
                     ) {
                         Row(
-                            modifier          = Modifier.padding(horizontal = 8.dp, vertical = 4.dp),
+                            modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp),
                             verticalAlignment = Alignment.CenterVertically
                         ) {
                             Text(
-                                text  = det.pestInfo?.namaIndonesia ?: det.label,
+                                text = det.pestInfo?.namaIndonesia ?: det.label,
                                 style = MaterialTheme.typography.labelSmall.copy(
-                                    color      = Color.White,
+                                    color = Color.White,
                                     fontWeight = FontWeight.SemiBold
                                 )
                             )
                             Spacer(Modifier.width(6.dp))
                             Text(
-                                text  = "$conf%",
+                                text = "$conf%",
                                 style = MaterialTheme.typography.labelSmall.copy(
-                                    color      = col,
+                                    color = col,
                                     fontWeight = FontWeight.Bold
                                 )
                             )

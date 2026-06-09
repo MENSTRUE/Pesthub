@@ -17,13 +17,15 @@ object DatabaseModule {
 
     @Provides
     @Singleton
-    fun provideDatabase(@ApplicationContext context: Context): PestHubDatabase =
+    fun provideDatabase(
+        @ApplicationContext context: Context
+    ): PestHubDatabase =
         Room.databaseBuilder(
             context,
             PestHubDatabase::class.java,
             PestHubDatabase.DATABASE_NAME
         )
-            .fallbackToDestructiveMigration()
+            .fallbackToDestructiveMigrationOnDowngrade(dropAllTables = true)
             .build()
 
     @Provides

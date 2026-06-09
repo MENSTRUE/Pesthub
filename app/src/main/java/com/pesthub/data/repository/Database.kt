@@ -32,8 +32,8 @@ interface ScanRecordDao {
 }
 
 @Database(
-    entities  = [ScanRecord::class],
-    version   = 1,
+    entities     = [ScanRecord::class],
+    version      = 1,
     exportSchema = false
 )
 @TypeConverters(PestConverters::class)
